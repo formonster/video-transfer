@@ -1,0 +1,28 @@
+{
+  "pageTitle": "抖音-记录美好生活",
+  "pageUrl": "https://www.douyin.com/follow",
+  "startedAt": 1783261628698,
+  "stoppedAt": 1783262807503,
+  "recordedSeconds": 1179,
+  "originalVideoDuration": 209.4,
+  "video": {
+    "index": 0,
+    "currentTime": 100.15047,
+    "duration": 209.4,
+    "paused": true,
+    "ended": false,
+    "readyState": 4,
+    "playbackRate": 1,
+    "visible": true,
+    "width": 1330,
+    "height": 865,
+    "videoWidth": 1080,
+    "videoHeight": 1920,
+    "videoCount": 6,
+    "src": "blob:https://www.douyin.com/931140f7-37f0-41d3-be74-08181d3a5bbe",
+    "capturedAt": 1783261628624
+  },
+  "finalTitle": "抖音-记录美好生活",
+  "archiveFolderPath": "/Users/ding/knowledge_base/视频总结/20260705-222708",
+  "summaryRetriedAt": "2026-07-05T15:13:02.866Z"
+}

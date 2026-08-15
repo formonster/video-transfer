@@ -1,0 +1,2092 @@
+[
+  {
+    "sequence": "final.0.0",
+    "recordingStartSeconds": 5.09,
+    "recordingEndSeconds": 10.09,
+    "startSeconds": 0.08565099999998438,
+    "endSeconds": 5.085650999999984,
+    "start": "0:00",
+    "end": "0:05",
+    "text": "这个免费开源的AI视频系列教程，目前播放量已经突破一千九百万频道，也因此入选抖音阅读精选。"
+  },
+  {
+    "sequence": "final.1.0",
+    "recordingStartSeconds": 10.09,
+    "recordingEndSeconds": 13.57,
+    "startSeconds": 5.085650999999984,
+    "endSeconds": 8.565651000000003,
+    "start": "0:05",
+    "end": "0:08",
+    "text": "为了回馈大家，我把整个系列的精华要点整理成了这期超长回馈视频。"
+  },
+  {
+    "sequence": "final.2.0",
+    "recordingStartSeconds": 13.57,
+    "recordingEndSeconds": 15.45,
+    "startSeconds": 8.565651000000003,
+    "endSeconds": 10.445650999999998,
+    "start": "0:08",
+    "end": "0:10",
+    "text": "没有套路，只讲真正能提升能力的内容。"
+  },
+  {
+    "sequence": "final.3.0",
+    "recordingStartSeconds": 15.45,
+    "recordingEndSeconds": 32.09,
+    "startSeconds": 10.445650999999998,
+    "endSeconds": 27.085650999999984,
+    "start": "0:10",
+    "end": "0:27",
+    "text": "那我们就直接开始今天的学习吧。"
+  },
+  {
+    "sequence": "final.4.0",
+    "recordingStartSeconds": 32.09,
+    "recordingEndSeconds": 33.91,
+    "startSeconds": 27.085650999999984,
+    "endSeconds": 28.90565099999992,
+    "start": "0:27",
+    "end": "0:28",
+    "text": "这个视频就是用这二十个纯文字生成的。"
+  },
+  {
+    "sequence": "final.5.0",
+    "recordingStartSeconds": 33.91,
+    "recordingEndSeconds": 36.79,
+    "startSeconds": 28.90565099999992,
+    "endSeconds": 31.785650999999916,
+    "start": "0:28",
+    "end": "0:31",
+    "text": "我故意限制字数的目的是为了降低上手难度，更适合入门。"
+  },
+  {
+    "sequence": "final.6.0",
+    "recordingStartSeconds": 36.79,
+    "recordingEndSeconds": 40.11,
+    "startSeconds": 31.785650999999916,
+    "endSeconds": 35.105650999999966,
+    "start": "0:31",
+    "end": "0:35",
+    "text": "所以你只要学会可复现的科学原理和方法，哪怕只有二十个字也能出片。"
+  },
+  {
+    "sequence": "final.7.0",
+    "recordingStartSeconds": 40.11,
+    "recordingEndSeconds": 43.71,
+    "startSeconds": 35.105650999999966,
+    "endSeconds": 38.70565099999999,
+    "start": "0:35",
+    "end": "0:38",
+    "text": "大家可以把这句话复制进语的AI视频工具衍生成完事。"
+  },
+  {
+    "sequence": "final.8.0",
+    "recordingStartSeconds": 43.71,
+    "recordingEndSeconds": 48.79,
+    "startSeconds": 38.70565099999999,
+    "endSeconds": 43.785650999999916,
+    "start": "0:38",
+    "end": "0:43",
+    "text": "但一开始，我既然说了不教模板，直教能力，所以这里必须教会大家一个关键概念主体与条件分布。"
+  },
+  {
+    "sequence": "final.9.0",
+    "recordingStartSeconds": 48.79,
+    "recordingEndSeconds": 54.63,
+    "startSeconds": 43.785650999999916,
+    "endSeconds": 49.62565099999995,
+    "start": "0:43",
+    "end": "0:49",
+    "text": "这句话里的这个在AI模型的里就叫做主体，是画面里最核心最抓眼球的那个可以理解为是整个画面的主角。"
+  },
+  {
+    "sequence": "final.10.0",
+    "recordingStartSeconds": 54.63,
+    "recordingEndSeconds": 56.39,
+    "startSeconds": 49.62565099999995,
+    "endSeconds": 51.38565099999994,
+    "start": "0:49",
+    "end": "0:51",
+    "text": "那它在模型内部到底有什么用呢？"
+  },
+  {
+    "sequence": "final.11.0",
+    "recordingStartSeconds": 56.39,
+    "recordingEndSeconds": 66.49,
+    "startSeconds": 51.38565099999994,
+    "endSeconds": 61.48565099999996,
+    "start": "0:51",
+    "end": "1:01",
+    "text": "在底层AI,视频模型做的事情，其实叫条件生成给定文本t去生成更符合条件的视频v它就像在写命题作文，题目定了，但答案不止一个模型要做的是在所有可能答案里尽量交出最"
+  },
+  {
+    "sequence": "final.12.0",
+    "recordingStartSeconds": 66.49,
+    "recordingEndSeconds": 67.23,
+    "startSeconds": 61.48565099999996,
+    "endSeconds": 62.22565099999997,
+    "start": "1:01",
+    "end": "1:02",
+    "text": "贴题的那一份。"
+  },
+  {
+    "sequence": "final.13.0",
+    "recordingStartSeconds": 67.23,
+    "recordingEndSeconds": 72.39,
+    "startSeconds": 62.22565099999997,
+    "endSeconds": 67.38565099999994,
+    "start": "1:02",
+    "end": "1:07",
+    "text": "而主体通常就是这道题最想写的那个主角雾器、红光、积水这些元素也都会围绕它被组织起来。"
+  },
+  {
+    "sequence": "final.14.0",
+    "recordingStartSeconds": 72.39,
+    "recordingEndSeconds": 76.35,
+    "startSeconds": 67.38565099999994,
+    "endSeconds": 71.34565099999998,
+    "start": "1:07",
+    "end": "1:11",
+    "text": "现在我们来验证一下理论，看看如果只改主体，整个视频会不会跟着一起彻底变化。"
+  },
+  {
+    "sequence": "final.15.0",
+    "recordingStartSeconds": 76.35,
+    "recordingEndSeconds": 94.24,
+    "startSeconds": 71.34565099999998,
+    "endSeconds": 89.23565099999996,
+    "start": "1:11",
+    "end": "1:29",
+    "text": "我们把提示词里的主体换成这个一起看看生成结果吧。"
+  },
+  {
+    "sequence": "final.16.0",
+    "recordingStartSeconds": 94.24,
+    "recordingEndSeconds": 113.96,
+    "startSeconds": 89.23565099999996,
+    "endSeconds": 108.95565099999999,
+    "start": "1:29",
+    "end": "1:48",
+    "text": "如果我们想要赛博朋克二零七七的感觉，我们可以把主体换成赛博五十双眼一起再看看生成效果吧。"
+  },
+  {
+    "sequence": "final.17.0",
+    "recordingStartSeconds": 113.96,
+    "recordingEndSeconds": 122.8,
+    "startSeconds": 108.95565099999999,
+    "endSeconds": 117.7956509999999,
+    "start": "1:48",
+    "end": "1:57",
+    "text": "所以现在暂停这个视频，把这句话复制到你的AI视频生成工具，将空格处换成你喜欢的任何主体，然后点生成，唯一的要求是只用纯文字生成不用图片。"
+  },
+  {
+    "sequence": "final.18.0",
+    "recordingStartSeconds": 122.8,
+    "recordingEndSeconds": 125.02,
+    "startSeconds": 117.7956509999999,
+    "endSeconds": 120.01565099999993,
+    "start": "1:57",
+    "end": "2:00",
+    "text": "有些同学可能会疑惑，为什么先不让用图片？"
+  },
+  {
+    "sequence": "final.19.0",
+    "recordingStartSeconds": 125.02,
+    "recordingEndSeconds": 127.94,
+    "startSeconds": 120.01565099999993,
+    "endSeconds": 122.9356509999999,
+    "start": "2:00",
+    "end": "2:02",
+    "text": "因为图上视频有一个对基本功扎实的同学来说是优点。"
+  },
+  {
+    "sequence": "final.20.0",
+    "recordingStartSeconds": 127.94,
+    "recordingEndSeconds": 133.46,
+    "startSeconds": 122.9356509999999,
+    "endSeconds": 128.455651,
+    "start": "2:02",
+    "end": "2:08",
+    "text": "但对多数人来说是缺点的地方，就是图片会帮你锁定一部分要素，但不会告诉你锁了哪些没锁，哪些。"
+  },
+  {
+    "sequence": "final.21.0",
+    "recordingStartSeconds": 133.46,
+    "recordingEndSeconds": 139.38,
+    "startSeconds": 128.455651,
+    "endSeconds": 134.37565099999995,
+    "start": "2:08",
+    "end": "2:14",
+    "text": "如果误以为自己看懂了，实际上分不清要素，甚至还分错了，写出来的提示词就会和图片打架生成的视频反而更差。"
+  },
+  {
+    "sequence": "final.22.0",
+    "recordingStartSeconds": 139.38,
+    "recordingEndSeconds": 143.82,
+    "startSeconds": 134.37565099999995,
+    "endSeconds": 138.815651,
+    "start": "2:14",
+    "end": "2:18",
+    "text": "先用纯文字把每个要素练明白，到时候再加图片你才分得清哪些该写，哪些不用写。"
+  },
+  {
+    "sequence": "final.23.0",
+    "recordingStartSeconds": 143.82,
+    "recordingEndSeconds": 144.58,
+    "startSeconds": 138.815651,
+    "endSeconds": 139.575651,
+    "start": "2:18",
+    "end": "2:19",
+    "text": "所以不要着急。"
+  },
+  {
+    "sequence": "final.24.0",
+    "recordingStartSeconds": 144.58,
+    "recordingEndSeconds": 150.52,
+    "startSeconds": 139.575651,
+    "endSeconds": 145.51565099999993,
+    "start": "2:19",
+    "end": "2:25",
+    "text": "在接下来的视频里，我会一步步教大家如何精确的控制所有要素，最终精准实现大脑中所有极具想象力和创造力的画面。"
+  },
+  {
+    "sequence": "final.25.0",
+    "recordingStartSeconds": 150.52,
+    "recordingEndSeconds": 152.42,
+    "startSeconds": 145.51565099999993,
+    "endSeconds": 147.4156509999999,
+    "start": "2:25",
+    "end": "2:27",
+    "text": "但做到这一点，只靠主体还远远不够。"
+  },
+  {
+    "sequence": "final.26.0",
+    "recordingStartSeconds": 152.42,
+    "recordingEndSeconds": 155.52,
+    "startSeconds": 147.4156509999999,
+    "endSeconds": 150.51565099999993,
+    "start": "2:27",
+    "end": "2:30",
+    "text": "下一步，我们再给画面加上三个新要素，看看控制力可以提升多少。"
+  },
+  {
+    "sequence": "final.27.0",
+    "recordingStartSeconds": 155.52,
+    "recordingEndSeconds": 172.23,
+    "startSeconds": 150.51565099999993,
+    "endSeconds": 167.22565099999997,
+    "start": "2:30",
+    "end": "2:47",
+    "text": "先看教学案例，为了课程难度循序渐进。"
+  },
+  {
+    "sequence": "final.28.0",
+    "recordingStartSeconds": 172.23,
+    "recordingEndSeconds": 175.23,
+    "startSeconds": 167.22565099999997,
+    "endSeconds": 170.22565099999997,
+    "start": "2:47",
+    "end": "2:50",
+    "text": "刚刚案例的提示词被限制在这四个要素主体已经学过了。"
+  },
+  {
+    "sequence": "final.29.0",
+    "recordingStartSeconds": 175.23,
+    "recordingEndSeconds": 181.63,
+    "startSeconds": 170.22565099999997,
+    "endSeconds": 176.62565099999995,
+    "start": "2:50",
+    "end": "2:56",
+    "text": "现在我们借这个案例，一口气拿下这三个要素，进一步提升大家对模型生成的控制力，轻松做出比第一次更高质量的内容。"
+  },
+  {
+    "sequence": "final.30.0",
+    "recordingStartSeconds": 181.63,
+    "recordingEndSeconds": 186.17,
+    "startSeconds": 176.62565099999995,
+    "endSeconds": 181.1656509999999,
+    "start": "2:56",
+    "end": "3:01",
+    "text": "第一个是景别，其实大家在平时手机摄影的时候经常会用，只是对景别这个专业名词不太熟悉。"
+  },
+  {
+    "sequence": "final.31.0",
+    "recordingStartSeconds": 186.17,
+    "recordingEndSeconds": 188.05,
+    "startSeconds": 181.1656509999999,
+    "endSeconds": 183.04565100000002,
+    "start": "3:01",
+    "end": "3:03",
+    "text": "说通俗一点就是被拍摄的内容要拍的多大。"
+  },
+  {
+    "sequence": "final.32.0",
+    "recordingStartSeconds": 188.05,
+    "recordingEndSeconds": 190.69,
+    "startSeconds": 183.04565100000002,
+    "endSeconds": 185.6856509999999,
+    "start": "3:03",
+    "end": "3:05",
+    "text": "我用视频给大家直观的展示一下常见八种景别的素览。"
+  },
+  {
+    "sequence": "final.33.0",
+    "recordingStartSeconds": 190.69,
+    "recordingEndSeconds": 199.67,
+    "startSeconds": 185.6856509999999,
+    "endSeconds": 194.6656509999999,
+    "start": "3:05",
+    "end": "3:14",
+    "text": "一般微距指的是拍一个极小的肉眼平时根本注意不到的细节，极特写则比微距稍大一点，但只拍的某个部分，而特写则是拍到主体整张脸，从头顶到下巴，表情看的清清楚楚。"
+  },
+  {
+    "sequence": "final.34.0",
+    "recordingStartSeconds": 199.67,
+    "recordingEndSeconds": 203.13,
+    "startSeconds": 194.6656509999999,
+    "endSeconds": 198.12565099999995,
+    "start": "3:14",
+    "end": "3:18",
+    "text": "中景大概要拍到腰部以上，能看到人的手势和上半身的动作。"
+  },
+  {
+    "sequence": "final.35.0",
+    "recordingStartSeconds": 203.13,
+    "recordingEndSeconds": 208.37,
+    "startSeconds": 198.12565099999995,
+    "endSeconds": 203.36565099999996,
+    "start": "3:18",
+    "end": "3:23",
+    "text": "全景需要拍到完整的一个人，从头画脚都在画面里边到了远景人变小了，周围的环境开始占主导。"
+  },
+  {
+    "sequence": "final.36.0",
+    "recordingStartSeconds": 208.37,
+    "recordingEndSeconds": 213.25,
+    "startSeconds": 203.36565099999996,
+    "endSeconds": 208.24565099999995,
+    "start": "3:23",
+    "end": "3:28",
+    "text": "能看到人的哪个地方，能看到大远景人非常非常小，甚至快看不到了，整个画面都是壮阔的环境。"
+  },
+  {
+    "sequence": "final.37.0",
+    "recordingStartSeconds": 213.25,
+    "recordingEndSeconds": 217.33,
+    "startSeconds": 208.24565099999995,
+    "endSeconds": 212.325651,
+    "start": "3:28",
+    "end": "3:32",
+    "text": "拍一个特殊的电场镜头，拍的是整个场所的全貌，告诉观众故事发生在哪里。"
+  },
+  {
+    "sequence": "final.38.0",
+    "recordingStartSeconds": 217.33,
+    "recordingEndSeconds": 219.61,
+    "startSeconds": 212.325651,
+    "endSeconds": 214.60565099999997,
+    "start": "3:32",
+    "end": "3:34",
+    "text": "景别在AI模型，底层操控的是空间语义密度。"
+  },
+  {
+    "sequence": "final.39.0",
+    "recordingStartSeconds": 219.61,
+    "recordingEndSeconds": 224.43,
+    "startSeconds": 214.60565099999997,
+    "endSeconds": 219.4256509999999,
+    "start": "3:34",
+    "end": "3:39",
+    "text": "你可以想象你手里有一桶固定数量的乐高积入零件，这种零件就是AI模型能调动的全部算力。"
+  },
+  {
+    "sequence": "final.40.0",
+    "recordingStartSeconds": 224.43,
+    "recordingEndSeconds": 232.08,
+    "startSeconds": 219.4256509999999,
+    "endSeconds": 227.075651,
+    "start": "3:39",
+    "end": "3:47",
+    "text": "你可以用微距把模型算力砸在雕刻露珠内部折射的微光之中，也可以用大远景，用算力打造一整座城景，拍来足够震撼的度感和空间纵深。"
+  },
+  {
+    "sequence": "final.41.0",
+    "recordingStartSeconds": 232.08,
+    "recordingEndSeconds": 236.66,
+    "startSeconds": 227.075651,
+    "endSeconds": 231.65565099999992,
+    "start": "3:47",
+    "end": "3:51",
+    "text": "所以，如果说主体决定了模型的注意力给谁，而景别就决定了注意力在空间上如何分配。"
+  },
+  {
+    "sequence": "final.42.0",
+    "recordingStartSeconds": 236.66,
+    "recordingEndSeconds": 238.18,
+    "startSeconds": 231.65565099999992,
+    "endSeconds": 233.1756509999999,
+    "start": "3:51",
+    "end": "3:53",
+    "text": "接下来说第二个要素的动作。"
+  },
+  {
+    "sequence": "final.43.0",
+    "recordingStartSeconds": 238.18,
+    "recordingEndSeconds": 243.74,
+    "startSeconds": 233.1756509999999,
+    "endSeconds": 238.73565099999996,
+    "start": "3:53",
+    "end": "3:58",
+    "text": "如果说主体决定了谁是主角，景别决定了镜头离他有多远，那么动作决定了就是他在做什么，以及接下来会怎么动。"
+  },
+  {
+    "sequence": "final.44.0",
+    "recordingStartSeconds": 243.74,
+    "recordingEndSeconds": 249.6,
+    "startSeconds": 238.73565099999996,
+    "endSeconds": 244.59565099999998,
+    "start": "3:58",
+    "end": "4:04",
+    "text": "从更底层的角度看，AI视频模型在处理动作时，本质上是在做动作语义理解和时空运动建模。"
+  },
+  {
+    "sequence": "final.45.0",
+    "recordingStartSeconds": 249.6,
+    "recordingEndSeconds": 253.4,
+    "startSeconds": 244.59565099999998,
+    "endSeconds": 248.39565099999993,
+    "start": "4:04",
+    "end": "4:08",
+    "text": "简单说，你写提示词，就像导演在片场喊口令，而是就是你的演员，你喊什么？"
+  },
+  {
+    "sequence": "final.46.0",
+    "recordingStartSeconds": 253.4,
+    "recordingEndSeconds": 253.88,
+    "startSeconds": 248.39565099999993,
+    "endSeconds": 248.87565099999995,
+    "start": "4:08",
+    "end": "4:08",
+    "text": "他做什么。"
+  },
+  {
+    "sequence": "final.47.0",
+    "recordingStartSeconds": 253.88,
+    "recordingEndSeconds": 262.74,
+    "startSeconds": 248.87565099999995,
+    "endSeconds": 257.73565099999996,
+    "start": "4:08",
+    "end": "4:17",
+    "text": "但AI视频模型和人类不同，他做出球落地在弹起的视频，并不是因为懂物理公式，而是他在训练中看过几百万次类似视频，学会了像素变化的规律和经验性的物理视觉印象。"
+  },
+  {
+    "sequence": "final.48.0",
+    "recordingStartSeconds": 262.74,
+    "recordingEndSeconds": 269.44,
+    "startSeconds": 257.73565099999996,
+    "endSeconds": 264.4356509999999,
+    "start": "4:17",
+    "end": "4:24",
+    "text": "所以大家在提示词里描述动作时，不要写球以九点八米每秒的加速度下落这类内容，而是写球快速落下，撞击地面后弹起。"
+  },
+  {
+    "sequence": "final.49.0",
+    "recordingStartSeconds": 269.44,
+    "recordingEndSeconds": 274.58,
+    "startSeconds": 264.4356509999999,
+    "endSeconds": 269.575651,
+    "start": "4:24",
+    "end": "4:29",
+    "text": "其核心原则就是在提示词里要模型去模仿他曾看过的视频，而不要指望能教会他什么常识或知识。"
+  },
+  {
+    "sequence": "final.50.0",
+    "recordingStartSeconds": 274.58,
+    "recordingEndSeconds": 278.9,
+    "startSeconds": 269.575651,
+    "endSeconds": 273.89565099999993,
+    "start": "4:29",
+    "end": "4:33",
+    "text": "如果主角不是人物，或者你需要控制环境元素的动态，这也属于动作调度的范畴。"
+  },
+  {
+    "sequence": "final.51.0",
+    "recordingStartSeconds": 278.9,
+    "recordingEndSeconds": 287.86,
+    "startSeconds": 273.89565099999993,
+    "endSeconds": 282.85565099999997,
+    "start": "4:33",
+    "end": "4:42",
+    "text": "最后一个要素场景，在AI视频生成模型中，场景信息可被视为一种全局条件约束，会在诊段视频生成过程中持续影响画面的空间结构、光照氛围、材质、质感和一致性。"
+  },
+  {
+    "sequence": "final.52.0",
+    "recordingStartSeconds": 287.86,
+    "recordingEndSeconds": 294.39,
+    "startSeconds": 282.85565099999997,
+    "endSeconds": 289.38565099999994,
+    "start": "4:42",
+    "end": "4:49",
+    "text": "场景并不能简单理解为背景板，它决定着故事发生在哪个世界一个持续生效的世界规则，更是让故事和动作逻辑成立的条件。"
+  },
+  {
+    "sequence": "final.53.0",
+    "recordingStartSeconds": 294.39,
+    "recordingEndSeconds": 300.09,
+    "startSeconds": 289.38565099999994,
+    "endSeconds": 295.085651,
+    "start": "4:49",
+    "end": "4:55",
+    "text": "现在我们把今天学的三个要素，加上第一课的主体组合起来，推荐给大家一个对新手特别友好的方法填空法。"
+  },
+  {
+    "sequence": "final.54.0",
+    "recordingStartSeconds": 300.09,
+    "recordingEndSeconds": 303.85,
+    "startSeconds": 295.085651,
+    "endSeconds": 298.845651,
+    "start": "4:55",
+    "end": "4:58",
+    "text": "大家只需要根据括号内的要素进行填空，最后拼成一个提示词即可。"
+  },
+  {
+    "sequence": "final.55.0",
+    "recordingStartSeconds": 303.85,
+    "recordingEndSeconds": 304.69,
+    "startSeconds": 298.845651,
+    "endSeconds": 299.6856509999999,
+    "start": "4:58",
+    "end": "4:59",
+    "text": "我带大家做一遍。"
+  },
+  {
+    "sequence": "final.56.0",
+    "recordingStartSeconds": 304.69,
+    "recordingEndSeconds": 309.27,
+    "startSeconds": 299.6856509999999,
+    "endSeconds": 304.26565099999993,
+    "start": "4:59",
+    "end": "5:04",
+    "text": "在开始的教学案例中，总主体由男子和魔毯二者共同构成，贯穿整个视频确定总主体。"
+  },
+  {
+    "sequence": "final.57.0",
+    "recordingStartSeconds": 309.27,
+    "recordingEndSeconds": 312.35,
+    "startSeconds": 304.26565099999993,
+    "endSeconds": 307.345651,
+    "start": "5:04",
+    "end": "5:07",
+    "text": "之后我们展开来写零到三秒，我们就给这四个元素填空即可。"
+  },
+  {
+    "sequence": "final.58.0",
+    "recordingStartSeconds": 312.35,
+    "recordingEndSeconds": 315.49,
+    "startSeconds": 307.345651,
+    "endSeconds": 310.48565099999996,
+    "start": "5:07",
+    "end": "5:10",
+    "text": "目的是表达出这几秒内景别主体构作场景的内容。"
+  },
+  {
+    "sequence": "final.59.0",
+    "recordingStartSeconds": 315.49,
+    "recordingEndSeconds": 318.51,
+    "startSeconds": 310.48565099999996,
+    "endSeconds": 313.50565099999994,
+    "start": "5:10",
+    "end": "5:13",
+    "text": "同理，接下来的部分，我们划分多少个段落，就把这四个空填多少次。"
+  },
+  {
+    "sequence": "final.60.0",
+    "recordingStartSeconds": 318.51,
+    "recordingEndSeconds": 322.19,
+    "startSeconds": 313.50565099999994,
+    "endSeconds": 317.18565099999995,
+    "start": "5:13",
+    "end": "5:17",
+    "text": "最后就是拼接成为一个真正的提示词，其实非常简单，就三句话。"
+  },
+  {
+    "sequence": "final.61.0",
+    "recordingStartSeconds": 322.19,
+    "recordingEndSeconds": 327.11,
+    "startSeconds": 317.18565099999995,
+    "endSeconds": 322.10565099999997,
+    "start": "5:17",
+    "end": "5:22",
+    "text": "第一句先写景别加主体告诉模型，拍多大拍谁，第二句写动作，告诉模型它在干什么。"
+  },
+  {
+    "sequence": "final.62.0",
+    "recordingStartSeconds": 327.11,
+    "recordingEndSeconds": 329.81,
+    "startSeconds": 322.10565099999997,
+    "endSeconds": 324.80565099999995,
+    "start": "5:22",
+    "end": "5:24",
+    "text": "第三句对时间段内场景进行精细化描述。"
+  },
+  {
+    "sequence": "final.63.0",
+    "recordingStartSeconds": 329.81,
+    "recordingEndSeconds": 337.59,
+    "startSeconds": 324.80565099999995,
+    "endSeconds": 332.5856509999999,
+    "start": "5:24",
+    "end": "5:32",
+    "text": "就这样，景别开头动作中间场景收尾，一个镜头三句话，四个镜头按时间线排下去，最后末尾加一行风格关键词完整的提示词就出来了。"
+  },
+  {
+    "sequence": "final.64.0",
+    "recordingStartSeconds": 337.59,
+    "recordingEndSeconds": 342.63,
+    "startSeconds": 332.5856509999999,
+    "endSeconds": 337.62565099999995,
+    "start": "5:32",
+    "end": "5:37",
+    "text": "从这节课开始，大家只需精准修改，对应要素的位置，就能精准调控，整个视频就不要再去碰运气抽卡喽。"
+  },
+  {
+    "sequence": "final.65.0",
+    "recordingStartSeconds": 342.63,
+    "recordingEndSeconds": 348.29,
+    "startSeconds": 337.62565099999995,
+    "endSeconds": 343.285651,
+    "start": "5:37",
+    "end": "5:43",
+    "text": "当我们四个基础要素到手后，接下来就可以给你的AI视频装上电影的语言来精确控制画面张力。"
+  },
+  {
+    "sequence": "final.66.0",
+    "recordingStartSeconds": 348.29,
+    "recordingEndSeconds": 365.62,
+    "startSeconds": 343.285651,
+    "endSeconds": 360.61565099999996,
+    "start": "5:43",
+    "end": "6:00",
+    "text": "我们先看一段演示片逃离火星基地。"
+  },
+  {
+    "sequence": "final.67.0",
+    "recordingStartSeconds": 365.62,
+    "recordingEndSeconds": 368.38,
+    "startSeconds": 360.61565099999996,
+    "endSeconds": 363.37565099999995,
+    "start": "6:00",
+    "end": "6:03",
+    "text": "相比于前两次的演示片，这次大家能明显感受到画面更有张力。"
+  },
+  {
+    "sequence": "final.68.0",
+    "recordingStartSeconds": 368.38,
+    "recordingEndSeconds": 371.24,
+    "startSeconds": 363.37565099999995,
+    "endSeconds": 366.23565099999996,
+    "start": "6:03",
+    "end": "6:06",
+    "text": "这是因为我新加入了镜头视角、镜头、运动、构图三个要素。"
+  },
+  {
+    "sequence": "final.69.0",
+    "recordingStartSeconds": 371.24,
+    "recordingEndSeconds": 377,
+    "startSeconds": 366.23565099999996,
+    "endSeconds": 371.99565099999995,
+    "start": "6:06",
+    "end": "6:11",
+    "text": "先聊聊常见的五种镜头视角，仰拍是镜头，从下往上看，一般用来放大力量感或者营造压迫感。"
+  },
+  {
+    "sequence": "final.70.0",
+    "recordingStartSeconds": 377.02,
+    "recordingEndSeconds": 381.62,
+    "startSeconds": 372.01565099999993,
+    "endSeconds": 376.61565099999996,
+    "start": "6:12",
+    "end": "6:16",
+    "text": "而镜头从上往下看是俯拍，通常用来表现渺小、脆弱和一种被审视的感觉。"
+  },
+  {
+    "sequence": "final.71.0",
+    "recordingStartSeconds": 381.62,
+    "recordingEndSeconds": 386.04,
+    "startSeconds": 376.61565099999996,
+    "endSeconds": 381.035651,
+    "start": "6:16",
+    "end": "6:21",
+    "text": "当镜头与主体齐平的时候，你是中性的观察者，可以营造平等日常的感觉。"
+  },
+  {
+    "sequence": "final.72.0",
+    "recordingStartSeconds": 386.04,
+    "recordingEndSeconds": 388.2,
+    "startSeconds": 381.035651,
+    "endSeconds": 383.19565099999994,
+    "start": "6:21",
+    "end": "6:23",
+    "text": "等到了第一人称视角，镜头就成了主角的眼睛。"
+  },
+  {
+    "sequence": "final.73.0",
+    "recordingStartSeconds": 388.2,
+    "recordingEndSeconds": 393.2,
+    "startSeconds": 383.19565099999994,
+    "endSeconds": 388.19565099999994,
+    "start": "6:23",
+    "end": "6:28",
+    "text": "你会有一种带入主角的沉浸式体验，当镜头越过一个人的肩膀看对面时，不体现出一种空间关系。"
+  },
+  {
+    "sequence": "final.74.0",
+    "recordingStartSeconds": 393.2,
+    "recordingEndSeconds": 396.72,
+    "startSeconds": 388.19565099999994,
+    "endSeconds": 391.715651,
+    "start": "6:28",
+    "end": "6:31",
+    "text": "无论主角的对面，看的是宏大的场景，还是人物都能用来展示人物的反应。"
+  },
+  {
+    "sequence": "final.75.0",
+    "recordingStartSeconds": 396.72,
+    "recordingEndSeconds": 400.54,
+    "startSeconds": 391.715651,
+    "endSeconds": 395.535651,
+    "start": "6:31",
+    "end": "6:35",
+    "text": "当镜头基础扩散式AI视频模型里，并不存在一台可被直接操控的真实摄影机。"
+  },
+  {
+    "sequence": "final.76.0",
+    "recordingStartSeconds": 400.54,
+    "recordingEndSeconds": 403.12,
+    "startSeconds": 395.535651,
+    "endSeconds": 398.11565099999996,
+    "start": "6:35",
+    "end": "6:38",
+    "text": "镜头视角由注意力分布初始噪声和额外条件共同实现。"
+  },
+  {
+    "sequence": "final.77.0",
+    "recordingStartSeconds": 403.12,
+    "recordingEndSeconds": 406.76,
+    "startSeconds": 398.11565099999996,
+    "endSeconds": 401.75565099999994,
+    "start": "6:38",
+    "end": "6:41",
+    "text": "就像一首歌的氛围感是由古典和弦、混响好几个轨道一起配合出来。"
+  },
+  {
+    "sequence": "final.78.0",
+    "recordingStartSeconds": 406.76,
+    "recordingEndSeconds": 409.94,
+    "startSeconds": 401.75565099999994,
+    "endSeconds": 404.93565099999995,
+    "start": "6:41",
+    "end": "6:44",
+    "text": "想要精准指挥这支复杂的AI乐队，让大家集中注意力尽往一处使。"
+  },
+  {
+    "sequence": "final.79.0",
+    "recordingStartSeconds": 409.94,
+    "recordingEndSeconds": 411.5,
+    "startSeconds": 404.93565099999995,
+    "endSeconds": 406.49565099999995,
+    "start": "6:44",
+    "end": "6:46",
+    "text": "我们给出的乐谱就必须足够清晰。"
+  },
+  {
+    "sequence": "final.80.0",
+    "recordingStartSeconds": 411.5,
+    "recordingEndSeconds": 417.86,
+    "startSeconds": 406.49565099999995,
+    "endSeconds": 412.85565099999997,
+    "start": "6:46",
+    "end": "6:52",
+    "text": "所以我们提示词设计镜头视角的时候，就必须去写这些专业指序，让专业名词作为强有力的指令去引导模型，从而提高生成质量。"
+  },
+  {
+    "sequence": "final.81.0",
+    "recordingStartSeconds": 417.86,
+    "recordingEndSeconds": 419.9,
+    "startSeconds": 412.85565099999997,
+    "endSeconds": 414.89565099999993,
+    "start": "6:52",
+    "end": "6:54",
+    "text": "接下来聊聊构图，它决定的是画面内部的秩序。"
+  },
+  {
+    "sequence": "final.82.0",
+    "recordingStartSeconds": 419.9,
+    "recordingEndSeconds": 421.66,
+    "startSeconds": 414.89565099999993,
+    "endSeconds": 416.655651,
+    "start": "6:54",
+    "end": "6:56",
+    "text": "说简单点，就是决定着让观众先看哪里。"
+  },
+  {
+    "sequence": "final.83.0",
+    "recordingStartSeconds": 421.66,
+    "recordingEndSeconds": 423.56,
+    "startSeconds": 416.655651,
+    "endSeconds": 418.55565099999995,
+    "start": "6:56",
+    "end": "6:58",
+    "text": "这是影视作品中常用的对称构图。"
+  },
+  {
+    "sequence": "final.84.0",
+    "recordingStartSeconds": 423.56,
+    "recordingEndSeconds": 426.03,
+    "startSeconds": 418.55565099999995,
+    "endSeconds": 421.0256509999999,
+    "start": "6:58",
+    "end": "7:01",
+    "text": "画面呈左右两侧对称带有秩序和仪式感。"
+  },
+  {
+    "sequence": "final.85.0",
+    "recordingStartSeconds": 426.03,
+    "recordingEndSeconds": 430.79,
+    "startSeconds": 421.0256509999999,
+    "endSeconds": 425.785651,
+    "start": "7:01",
+    "end": "7:05",
+    "text": "副空间构图虽然画面大面积留白，主体只占一个小角落，但正因如此，其存在感更强。"
+  },
+  {
+    "sequence": "final.86.0",
+    "recordingStartSeconds": 430.79,
+    "recordingEndSeconds": 435.51,
+    "startSeconds": 425.785651,
+    "endSeconds": 430.50565099999994,
+    "start": "7:05",
+    "end": "7:10",
+    "text": "而引导线构图是利用道路光束这类线条，有意把观众的视线一步步引上，主体与镜头视角相同。"
+  },
+  {
+    "sequence": "final.87.0",
+    "recordingStartSeconds": 435.51,
+    "recordingEndSeconds": 440.93,
+    "startSeconds": 430.50565099999994,
+    "endSeconds": 435.92565099999996,
+    "start": "7:10",
+    "end": "7:15",
+    "text": "构图也在这支复杂的AI乐队里在写提示词的时候，仍然需要使用这些专业名词构图指印，越专业模型的执行就越不含糊。"
+  },
+  {
+    "sequence": "final.88.0",
+    "recordingStartSeconds": 440.93,
+    "recordingEndSeconds": 445.49,
+    "startSeconds": 435.92565099999996,
+    "endSeconds": 440.48565099999996,
+    "start": "7:15",
+    "end": "7:20",
+    "text": "接下来是镜头运动，它决定了镜头是在原地转头扫视，还是一步步逼近主角或者环绕主体。"
+  },
+  {
+    "sequence": "final.89.0",
+    "recordingStartSeconds": 445.49,
+    "recordingEndSeconds": 450.81,
+    "startSeconds": 440.48565099999996,
+    "endSeconds": 445.80565099999995,
+    "start": "7:20",
+    "end": "7:25",
+    "text": "比如最常见的堆随镜头跟着主体同步运动，可以拍追逐动作片段，放慢镜度，可以拍出陪伴感。"
+  },
+  {
+    "sequence": "final.90.0",
+    "recordingStartSeconds": 450.81,
+    "recordingEndSeconds": 452.81,
+    "startSeconds": 445.80565099999995,
+    "endSeconds": 447.80565099999995,
+    "start": "7:25",
+    "end": "7:27",
+    "text": "环绕镜头绕着主体转一圈，很有仪式感。"
+  },
+  {
+    "sequence": "final.91.0",
+    "recordingStartSeconds": 452.81,
+    "recordingEndSeconds": 461.96,
+    "startSeconds": 447.80565099999995,
+    "endSeconds": 456.95565099999993,
+    "start": "7:27",
+    "end": "7:36",
+    "text": "也可以三百六十度展示出史诗大片的感觉，拉远镜头慢慢往后退，周围环境开始露出来，有种孤独或释然的感觉。"
+  },
+  {
+    "sequence": "final.92.0",
+    "recordingStartSeconds": 461.96,
+    "recordingEndSeconds": 466.98,
+    "startSeconds": 456.95565099999993,
+    "endSeconds": 461.97565099999997,
+    "start": "7:36",
+    "end": "7:41",
+    "text": "推进镜头逼近，推进速度加快，紧张感就上来了。"
+  },
+  {
+    "sequence": "final.93.0",
+    "recordingStartSeconds": 466.98,
+    "recordingEndSeconds": 471.34,
+    "startSeconds": 461.97565099999997,
+    "endSeconds": 466.3356509999999,
+    "start": "7:41",
+    "end": "7:46",
+    "text": "静止镜头完全不动，纪录片里常见也可以用来展现凝视冷静的氛围。"
+  },
+  {
+    "sequence": "final.94.0",
+    "recordingStartSeconds": 471.34,
+    "recordingEndSeconds": 476.02,
+    "startSeconds": 466.3356509999999,
+    "endSeconds": 471.01565099999993,
+    "start": "7:46",
+    "end": "7:51",
+    "text": "平遥镜头盯在原地左右，转头就像站在那环顾四周，比较合适用，用来交代环境镜、镜、视视角、构图。"
+  },
+  {
+    "sequence": "final.95.0",
+    "recordingStartSeconds": 476.02,
+    "recordingEndSeconds": 480.28,
+    "startSeconds": 471.01565099999993,
+    "endSeconds": 475.2756509999999,
+    "start": "7:51",
+    "end": "7:55",
+    "text": "同理，我们也需借借助这些镜头运动专专业名词收缩模型，注意力得到更精确的结果。"
+  },
+  {
+    "sequence": "final.96.0",
+    "recordingStartSeconds": 480.28,
+    "recordingEndSeconds": 482.08,
+    "startSeconds": 475.2756509999999,
+    "endSeconds": 477.07565099999994,
+    "start": "7:55",
+    "end": "7:57",
+    "text": "但这并不意味着对模型的约束越越越好。"
+  },
+  {
+    "sequence": "final.97.0",
+    "recordingStartSeconds": 482.08,
+    "recordingEndSeconds": 486.24,
+    "startSeconds": 477.07565099999994,
+    "endSeconds": 481.23565099999996,
+    "start": "7:57",
+    "end": "8:01",
+    "text": "要模型型主主机制制，像一个让镜型的数的杂技演员，每多写一个必须满足的的束束。"
+  },
+  {
+    "sequence": "final.98.0",
+    "recordingStartSeconds": 486.24,
+    "recordingEndSeconds": 487.72,
+    "startSeconds": 481.23565099999996,
+    "endSeconds": 482.715651,
+    "start": "8:01",
+    "end": "8:02",
+    "text": "其等于往它手里多塞一个球。"
+  },
+  {
+    "sequence": "final.99.0",
+    "recordingStartSeconds": 487.72,
+    "recordingEndSeconds": 489.76,
+    "startSeconds": 482.715651,
+    "endSeconds": 484.75565099999994,
+    "start": "8:02",
+    "end": "8:04",
+    "text": "其实有提示词，共用一套编码和条件通道。"
+  },
+  {
+    "sequence": "final.100.0",
+    "recordingStartSeconds": 489.76,
+    "recordingEndSeconds": 493.44,
+    "startSeconds": 484.75565099999994,
+    "endSeconds": 488.43565099999995,
+    "start": "8:04",
+    "end": "8:08",
+    "text": "当这些约束在生成过程程产产竞争，演员就会不可避免免犯错或者遗漏。"
+  },
+  {
+    "sequence": "final.101.0",
+    "recordingStartSeconds": 493.44,
+    "recordingEndSeconds": 500.26,
+    "startSeconds": 488.43565099999995,
+    "endSeconds": 495.25565099999994,
+    "start": "8:08",
+    "end": "8:15",
+    "text": "所所大大使用填填法法时，可将模模型自己发挥，但生成果果对模型的要要素控，当，反而可获获更高高创作效效率和生成质量。"
+  },
+  {
+    "sequence": "final.102.0",
+    "recordingStartSeconds": 500.26,
+    "recordingEndSeconds": 506.46,
+    "startSeconds": 495.25565099999994,
+    "endSeconds": 501.45565099999993,
+    "start": "8:15",
+    "end": "8:21",
+    "text": "就刚刚刚例例提示示词来说，第一句主要是先把世界建立出来，用场景和景告告诉模型里是火星，灾难难在发生。"
+  },
+  {
+    "sequence": "final.103.0",
+    "recordingStartSeconds": 506.46,
+    "recordingEndSeconds": 508.62,
+    "startSeconds": 501.45565099999993,
+    "endSeconds": 503.61565099999996,
+    "start": "8:21",
+    "end": "8:23",
+    "text": "第第句主要用主体和动作塑造出宇航员。"
+  },
+  {
+    "sequence": "final.104.0",
+    "recordingStartSeconds": 508.62,
+    "recordingEndSeconds": 513.82,
+    "startSeconds": 503.61565099999996,
+    "endSeconds": 508.815651,
+    "start": "8:23",
+    "end": "8:28",
+    "text": "第四到第六句，在调动镜头视角和镜头运动，让化要成成画面的主导，最后几句将灾难的压迫感推向极致。"
+  },
+  {
+    "sequence": "final.105.0",
+    "recordingStartSeconds": 513.82,
+    "recordingEndSeconds": 517.86,
+    "startSeconds": 508.815651,
+    "endSeconds": 512.855651,
+    "start": "8:28",
+    "end": "8:32",
+    "text": "你会会发并不不每一句句把七个要素素结时，选择性的流控可以让画面质量更好。"
+  },
+  {
+    "sequence": "final.106.0",
+    "recordingStartSeconds": 517.86,
+    "recordingEndSeconds": 520.3,
+    "startSeconds": 512.855651,
+    "endSeconds": 515.2956509999999,
+    "start": "8:32",
+    "end": "8:35",
+    "text": "好程看到里画面面里发生什么，你经能基本拿捏了。"
+  },
+  {
+    "sequence": "final.107.0",
+    "recordingStartSeconds": 520.3,
+    "recordingEndSeconds": 527.69,
+    "startSeconds": 515.2956509999999,
+    "endSeconds": 522.685651,
+    "start": "8:35",
+    "end": "8:42",
+    "text": "但你有没有想过，同一个故事需要不同的风格版本时，其实根本不用全头头自己遍遍，需需要主题，质素素就爆爆，让别人去赌，你只需要和概率站在一边。"
+  },
+  {
+    "sequence": "final.108.0",
+    "recordingStartSeconds": 527.69,
+    "recordingEndSeconds": 529.27,
+    "startSeconds": 522.685651,
+    "endSeconds": 524.2656509999999,
+    "start": "8:42",
+    "end": "8:44",
+    "text": "首先我们需要了解决定同样内容。"
+  },
+  {
+    "sequence": "final.109.0",
+    "recordingStartSeconds": 529.27,
+    "recordingEndSeconds": 537.31,
+    "startSeconds": 524.2656509999999,
+    "endSeconds": 532.3056509999999,
+    "start": "8:44",
+    "end": "8:52",
+    "text": "但风格版本不同的是，这三个要素艺术风格定下世界的画风光线，推动剧情的时间线情绪基调，塑造角色的灵魂三把钥匙各开一扇门。"
+  },
+  {
+    "sequence": "final.110.0",
+    "recordingStartSeconds": 537.31,
+    "recordingEndSeconds": 543.29,
+    "startSeconds": 532.3056509999999,
+    "endSeconds": 538.2856509999999,
+    "start": "8:52",
+    "end": "8:58",
+    "text": "今天我们就先从艺术风格切入，第一步先用纯文字，把这四个要素组合并锁定下来，以确保更换艺术风格、光线和情绪。"
+  },
+  {
+    "sequence": "final.111.0",
+    "recordingStartSeconds": 543.29,
+    "recordingEndSeconds": 549.05,
+    "startSeconds": 538.2856509999999,
+    "endSeconds": 544.0456509999999,
+    "start": "8:58",
+    "end": "9:04",
+    "text": "后画面内容仍保持一致，内容加上艺术风格词生成第一个版本，大家在尝试的时候，可以像这样自由替换要素，打造你的专属内容。"
+  },
+  {
+    "sequence": "final.112.0",
+    "recordingStartSeconds": 549.05,
+    "recordingEndSeconds": 555.01,
+    "startSeconds": 544.0456509999999,
+    "endSeconds": 550.005651,
+    "start": "9:04",
+    "end": "9:10",
+    "text": "有了第一个艺术风格版本之后，第二步就是用最新的image二模型发送这个提示词，生成其他你喜欢的艺术风格的资产。"
+  },
+  {
+    "sequence": "final.113.0",
+    "recordingStartSeconds": 555.01,
+    "recordingEndSeconds": 560.65,
+    "startSeconds": 550.005651,
+    "endSeconds": 555.6456509999999,
+    "start": "9:10",
+    "end": "9:15",
+    "text": "我这里选的是皮克斯吉古丽水墨案例，也可以选择，比如art、 stcho像素艺术、赛博朋克霓虹。"
+  },
+  {
+    "sequence": "final.114.0",
+    "recordingStartSeconds": 560.65,
+    "recordingEndSeconds": 566.47,
+    "startSeconds": 555.6456509999999,
+    "endSeconds": 561.465651,
+    "start": "9:15",
+    "end": "9:21",
+    "text": "第三步，把这四张图分别丢进图层视频，选择首尾帧模式之后，我们就只需要做减法，告诉模型画面后续该怎么动就可以。"
+  },
+  {
+    "sequence": "final.115.0",
+    "recordingStartSeconds": 566.47,
+    "recordingEndSeconds": 569.39,
+    "startSeconds": 561.465651,
+    "endSeconds": 564.3856509999999,
+    "start": "9:21",
+    "end": "9:24",
+    "text": "比如让人物缓缓向前走，当然你也可以设计更多动作和要素进去。"
+  },
+  {
+    "sequence": "final.116.0",
+    "recordingStartSeconds": 569.39,
+    "recordingEndSeconds": 572.45,
+    "startSeconds": 564.3856509999999,
+    "endSeconds": 567.445651,
+    "start": "9:24",
+    "end": "9:27",
+    "text": "比如让四个初始要素已经被我们锁死，内容肯定不会发生大的偏移。"
+  },
+  {
+    "sequence": "final.117.0",
+    "recordingStartSeconds": 572.45,
+    "recordingEndSeconds": 574.37,
+    "startSeconds": 567.445651,
+    "endSeconds": 569.365651,
+    "start": "9:27",
+    "end": "9:29",
+    "text": "我面是仅仅用一个艺术风格要素的演示案例。"
+  },
+  {
+    "sequence": "final.118.0",
+    "recordingStartSeconds": 574.37,
+    "recordingEndSeconds": 578.69,
+    "startSeconds": 569.365651,
+    "endSeconds": 573.685651,
+    "start": "9:29",
+    "end": "9:33",
+    "text": "我们也可以使用光线要素，进一步打破艺术风格的默认氛围，让故事更加丰富和跌宕起伏。"
+  },
+  {
+    "sequence": "final.119.0",
+    "recordingStartSeconds": 578.69,
+    "recordingEndSeconds": 587.64,
+    "startSeconds": 573.685651,
+    "endSeconds": 582.6356509999999,
+    "start": "9:33",
+    "end": "9:42",
+    "text": "比如，我们先用柔和的金色成光洒在人物身上，给人温暖明亮感，让主角以荣耀之姿进入登场剧情，然后再转换为乌云蔽日的冷暗光，给人孤独感，让主角进入失术风情。"
+  },
+  {
+    "sequence": "final.120.0",
+    "recordingStartSeconds": 587.64,
+    "recordingEndSeconds": 591.2,
+    "startSeconds": 582.6356509999999,
+    "endSeconds": 586.195651,
+    "start": "9:42",
+    "end": "9:46",
+    "text": "再用雷电披下的暗红紫印光给人压迫感，让主角进入黑化剧情。"
+  },
+  {
+    "sequence": "final.121.0",
+    "recordingStartSeconds": 591.2,
+    "recordingEndSeconds": 593.98,
+    "startSeconds": 586.195651,
+    "endSeconds": 588.975651,
+    "start": "9:46",
+    "end": "9:48",
+    "text": "最后用夕阳彩虹交织的柔光，让主角进入回归救赎剧情。"
+  },
+  {
+    "sequence": "final.122.0",
+    "recordingStartSeconds": 593.98,
+    "recordingEndSeconds": 599.48,
+    "startSeconds": 588.975651,
+    "endSeconds": 594.475651,
+    "start": "9:48",
+    "end": "9:54",
+    "text": "就这样，十五秒内我们靠切换光线来推动剧情时间线的杠杆，在同一个艺术风格中快速走完了一段跌宕起伏的剧情湖。"
+  },
+  {
+    "sequence": "final.123.0",
+    "recordingStartSeconds": 599.48,
+    "recordingEndSeconds": 602.18,
+    "startSeconds": 594.475651,
+    "endSeconds": 597.1756509999999,
+    "start": "9:54",
+    "end": "9:57",
+    "text": "大家可以尝试替换这些位置的光线词汇，生成不同效果的视频。"
+  },
+  {
+    "sequence": "final.124.0",
+    "recordingStartSeconds": 602.18,
+    "recordingEndSeconds": 606.36,
+    "startSeconds": 597.1756509999999,
+    "endSeconds": 601.355651,
+    "start": "9:57",
+    "end": "10:01",
+    "text": "比如我把这些位置的词汇替换成这样，我们再生成一次，看看结果比比。"
+  },
+  {
+    "sequence": "final.125.0",
+    "recordingStartSeconds": 606.36,
+    "recordingEndSeconds": 615.77,
+    "startSeconds": 601.355651,
+    "endSeconds": 610.7656509999999,
+    "start": "10:01",
+    "end": "10:10",
+    "text": "刚刚第一个版本登场时，金色符文光环改为蓝色，失落时去掉雨水，加入夜幕、星辰黑画时，紫色和红色漩涡改为墨紫。"
+  },
+  {
+    "sequence": "final.126.0",
+    "recordingStartSeconds": 615.77,
+    "recordingEndSeconds": 617.25,
+    "startSeconds": 610.7656509999999,
+    "endSeconds": 612.245651,
+    "start": "10:10",
+    "end": "10:12",
+    "text": "归来时，夕阳彩虹替换为月光银河。"
+  },
+  {
+    "sequence": "final.127.0",
+    "recordingStartSeconds": 617.25,
+    "recordingEndSeconds": 621.01,
+    "startSeconds": 612.245651,
+    "endSeconds": 616.005651,
+    "start": "10:12",
+    "end": "10:16",
+    "text": "但在同一个宇宙里，同一个剧情节拍上，我们还能再做一件事来更换观众的情绪。"
+  },
+  {
+    "sequence": "final.128.0",
+    "recordingStartSeconds": 621.01,
+    "recordingEndSeconds": 622.83,
+    "startSeconds": 616.005651,
+    "endSeconds": 617.825651,
+    "start": "10:16",
+    "end": "10:17",
+    "text": "就是使用这期的第三个要素情绪基调。"
+  },
+  {
+    "sequence": "final.129.0",
+    "recordingStartSeconds": 622.83,
+    "recordingEndSeconds": 637.18,
+    "startSeconds": 617.825651,
+    "endSeconds": 632.1756509999999,
+    "start": "10:17",
+    "end": "10:32",
+    "text": "比如我们拿上面主角黑化来说，可以设计主角黑化时候有着悲伤过往的原因，这样就会让观众有点惋惜的情绪。"
+  },
+  {
+    "sequence": "final.130.0",
+    "recordingStartSeconds": 637.18,
+    "recordingEndSeconds": 638.34,
+    "startSeconds": 632.1756509999999,
+    "endSeconds": 633.335651,
+    "start": "10:32",
+    "end": "10:33",
+    "text": "一起来看看案例视频。"
+  },
+  {
+    "sequence": "final.131.0",
+    "recordingStartSeconds": 638.34,
+    "recordingEndSeconds": 640.78,
+    "startSeconds": 633.335651,
+    "endSeconds": 635.7756509999999,
+    "start": "10:33",
+    "end": "10:35",
+    "text": "大家可以发现三要素一换，同样的故事就会秒变风格。"
+  },
+  {
+    "sequence": "final.132.0",
+    "recordingStartSeconds": 640.78,
+    "recordingEndSeconds": 644.54,
+    "startSeconds": 635.7756509999999,
+    "endSeconds": 639.5356509999999,
+    "start": "10:35",
+    "end": "10:39",
+    "text": "现在大家就可以去试试给过去的自己的某个AI视频，换一套皮肤看看效果。"
+  },
+  {
+    "sequence": "final.133.0",
+    "recordingStartSeconds": 644.54,
+    "recordingEndSeconds": 647.98,
+    "startSeconds": 639.5356509999999,
+    "endSeconds": 642.975651,
+    "start": "10:39",
+    "end": "10:42",
+    "text": "那当我们换好皮肤后，如果时间还是匀速流过，你就会发现画面少了高级感。"
+  },
+  {
+    "sequence": "final.134.0",
+    "recordingStartSeconds": 647.98,
+    "recordingEndSeconds": 649.44,
+    "startSeconds": 642.975651,
+    "endSeconds": 644.435651,
+    "start": "10:42",
+    "end": "10:44",
+    "text": "因为优秀的电影没有流水账。"
+  },
+  {
+    "sequence": "final.135.0",
+    "recordingStartSeconds": 649.44,
+    "recordingEndSeconds": 656.98,
+    "startSeconds": 644.435651,
+    "endSeconds": 651.975651,
+    "start": "10:44",
+    "end": "10:51",
+    "text": "比如这两段内容，为什么一个像监控一个是有电影感的大片，因为监控只用描述这段时间里发生了什么，而电影感受的描述时间本身长什么样？"
+  },
+  {
+    "sequence": "final.136.0",
+    "recordingStartSeconds": 656.98,
+    "recordingEndSeconds": 659.48,
+    "startSeconds": 651.975651,
+    "endSeconds": 654.475651,
+    "start": "10:51",
+    "end": "10:54",
+    "text": "另外这个部分你也能让AI生成出你需要的时间模样。"
+  },
+  {
+    "sequence": "final.137.0",
+    "recordingStartSeconds": 659.48,
+    "recordingEndSeconds": 662.22,
+    "startSeconds": 654.475651,
+    "endSeconds": 657.215651,
+    "start": "10:54",
+    "end": "10:57",
+    "text": "首先我们需要用到一个叫时间戳法的提示词，撰写方法。"
+  },
+  {
+    "sequence": "final.138.0",
+    "recordingStartSeconds": 662.22,
+    "recordingEndSeconds": 666.44,
+    "startSeconds": 657.215651,
+    "endSeconds": 661.435651,
+    "start": "10:57",
+    "end": "11:01",
+    "text": "第一步，我们在最前面先写出时间段，告诉模型时间节拍在哪，然后写出其他要素。"
+  },
+  {
+    "sequence": "final.139.0",
+    "recordingStartSeconds": 666.44,
+    "recordingEndSeconds": 670.46,
+    "startSeconds": 661.435651,
+    "endSeconds": 665.455651,
+    "start": "11:01",
+    "end": "11:05",
+    "text": "比如景别动作告诉模型，画面内容是什么，最后加入时间描述词，告诉模型，刚刚写的画面内容。"
+  },
+  {
+    "sequence": "final.140.0",
+    "recordingStartSeconds": 670.46,
+    "recordingEndSeconds": 672.4,
+    "startSeconds": 665.455651,
+    "endSeconds": 667.3956509999999,
+    "start": "11:05",
+    "end": "11:07",
+    "text": "在这个时间段内，眼睛看到的样子应该是什么？"
+  },
+  {
+    "sequence": "final.141.0",
+    "recordingStartSeconds": 672.4,
+    "recordingEndSeconds": 674.04,
+    "startSeconds": 667.3956509999999,
+    "endSeconds": 669.0356509999999,
+    "start": "11:07",
+    "end": "11:09",
+    "text": "这就是描绘时间要素的全部命令。"
+  },
+  {
+    "sequence": "final.142.0",
+    "recordingStartSeconds": 674.04,
+    "recordingEndSeconds": 675.86,
+    "startSeconds": 669.0356509999999,
+    "endSeconds": 670.855651,
+    "start": "11:09",
+    "end": "11:10",
+    "text": "接下来我们通过案例来帮大家深化理解。"
+  },
+  {
+    "sequence": "final.143.0",
+    "recordingStartSeconds": 675.86,
+    "recordingEndSeconds": 677.8,
+    "startSeconds": 670.855651,
+    "endSeconds": 672.7956509999999,
+    "start": "11:10",
+    "end": "11:12",
+    "text": "这个是刚刚反面案例监控画面的提示词。"
+  },
+  {
+    "sequence": "final.144.0",
+    "recordingStartSeconds": 677.8,
+    "recordingEndSeconds": 682.84,
+    "startSeconds": 672.7956509999999,
+    "endSeconds": 677.835651,
+    "start": "11:12",
+    "end": "11:17",
+    "text": "当然，这样做出来的画面也不会出错，但是没有时间描述词片模型就只能用平均速度，平均将会把它演完。"
+  },
+  {
+    "sequence": "final.145.0",
+    "recordingStartSeconds": 682.84,
+    "recordingEndSeconds": 685.82,
+    "startSeconds": 677.835651,
+    "endSeconds": 680.815651,
+    "start": "11:17",
+    "end": "11:20",
+    "text": "而缺乏变化和电影感的监控画面就是这么来的。"
+  },
+  {
+    "sequence": "final.146.0",
+    "recordingStartSeconds": 685.82,
+    "recordingEndSeconds": 695.03,
+    "startSeconds": 680.815651,
+    "endSeconds": 690.0256509999999,
+    "start": "11:20",
+    "end": "11:30",
+    "text": "但是，如果我们使用同样的首尾帧图片一样的基础提示词，但方法看成时间戳法，再加上这些红色加粗的时间要素描述监控录像，就会立刻变成具有电影感的大片。"
+  },
+  {
+    "sequence": "final.147.0",
+    "recordingStartSeconds": 695.09,
+    "recordingEndSeconds": 699.73,
+    "startSeconds": 690.085651,
+    "endSeconds": 694.725651,
+    "start": "11:30",
+    "end": "11:34",
+    "text": "但如果有天甲方要求，或者你也突然想通过时间要素去刻画出飞跃前的蓄力，这个该如何实现呢？"
+  },
+  {
+    "sequence": "final.148.0",
+    "recordingStartSeconds": 699.73,
+    "recordingEndSeconds": 707.25,
+    "startSeconds": 694.725651,
+    "endSeconds": 702.245651,
+    "start": "11:34",
+    "end": "11:42",
+    "text": "其实你并不需要做很多，首先还是使用同样的首尾帧图片，再把提示词中第一个时间段从三秒延长到六秒，然后把完全静止部分换成蓄力屈膝的详细描述。"
+  },
+  {
+    "sequence": "final.149.0",
+    "recordingStartSeconds": 707.25,
+    "recordingEndSeconds": 712.51,
+    "startSeconds": 702.245651,
+    "endSeconds": 707.505651,
+    "start": "11:42",
+    "end": "11:47",
+    "text": "最后，只需要把后面两段的时间描述内容删除，成片，就会呈现出完全不同的观感。"
+  },
+  {
+    "sequence": "final.150.0",
+    "recordingStartSeconds": 712.51,
+    "recordingEndSeconds": 716.63,
+    "startSeconds": 707.505651,
+    "endSeconds": 711.625651,
+    "start": "11:47",
+    "end": "11:51",
+    "text": "但相比于告诉你方法有多好用，你更需要知道的是这个方法的边界和限制条件。"
+  },
+  {
+    "sequence": "final.151.0",
+    "recordingStartSeconds": 716.63,
+    "recordingEndSeconds": 722.25,
+    "startSeconds": 711.625651,
+    "endSeconds": 717.245651,
+    "start": "11:51",
+    "end": "11:57",
+    "text": "因为现在的AI视频模型在生成每一帧每个视觉区域时会一直参考整段提示词，而不是只看那一段时间戳里的内容。"
+  },
+  {
+    "sequence": "final.152.0",
+    "recordingStartSeconds": 722.25,
+    "recordingEndSeconds": 728.89,
+    "startSeconds": 717.245651,
+    "endSeconds": 723.8856509999999,
+    "start": "11:57",
+    "end": "12:03",
+    "text": "如果只用时间戳法模型在交叉注意力机制影响下，就可能会把你规定只能在前两秒出现的内容错误的在第八秒浮现，导致无谓的抽卡消耗。"
+  },
+  {
+    "sequence": "final.153.0",
+    "recordingStartSeconds": 728.89,
+    "recordingEndSeconds": 738.63,
+    "startSeconds": 723.8856509999999,
+    "endSeconds": 733.625651,
+    "start": "12:03",
+    "end": "12:13",
+    "text": "解决方法其实也很简单，就是我们今天一直在用的这个用首尾帧电图锁定画面的方案，让提示词里的时间戳只负责告诉模型节拍，即可将锁定画面内容的责任剥离出来，给图片去完成"
+  },
+  {
+    "sequence": "final.154.0",
+    "recordingStartSeconds": 738.63,
+    "recordingEndSeconds": 741.17,
+    "startSeconds": 733.625651,
+    "endSeconds": 736.1656509999999,
+    "start": "12:13",
+    "end": "12:16",
+    "text": "两个一起用，就可以极大减少模型生成画面错乱的概率。"
+  },
+  {
+    "sequence": "final.155.0",
+    "recordingStartSeconds": 741.17,
+    "recordingEndSeconds": 749.77,
+    "startSeconds": 736.1656509999999,
+    "endSeconds": 744.7656509999999,
+    "start": "12:16",
+    "end": "12:24",
+    "text": "回顾第一次讲过的这五维坐标系，这四个维度在前四节我们已经一一集齐，而现在我们补上了最后一维时间轴与状态演变比上时间戳提示词、撰写方法和电图锁定方案相结合。"
+  },
+  {
+    "sequence": "final.156.0",
+    "recordingStartSeconds": 749.77,
+    "recordingEndSeconds": 754.43,
+    "startSeconds": 744.7656509999999,
+    "endSeconds": 749.4256509999999,
+    "start": "12:24",
+    "end": "12:29",
+    "text": "从今天起，你写的每一条提示词都可以是一部完整的影片，但当坐标系画好要素一个也不缺失。"
+  },
+  {
+    "sequence": "final.157.0",
+    "recordingStartSeconds": 754.43,
+    "recordingEndSeconds": 758.61,
+    "startSeconds": 749.4256509999999,
+    "endSeconds": 753.605651,
+    "start": "12:29",
+    "end": "12:33",
+    "text": "为什么有人单发出片，有人却四次抽空这个差距，就需要用到接下来的知识帮我们补齐。"
+  },
+  {
+    "sequence": "final.158.0",
+    "recordingStartSeconds": 758.61,
+    "recordingEndSeconds": 765.33,
+    "startSeconds": 753.605651,
+    "endSeconds": 760.325651,
+    "start": "12:33",
+    "end": "12:40",
+    "text": "比如我样想做破碎记忆，闪回的电影及特效，左边出来的是发呆，右边完美还原差的不是抽卡次数，而是你是否知道四条提示词撰写原则。"
+  },
+  {
+    "sequence": "final.159.0",
+    "recordingStartSeconds": 765.33,
+    "recordingEndSeconds": 770.96,
+    "startSeconds": 760.325651,
+    "endSeconds": 765.955651,
+    "start": "12:40",
+    "end": "12:45",
+    "text": "在这一小节里为你解决AI视频里大部分的抽卡浪费问题，每次生成之前都能预先排雷，最终自行单发出片。"
+  },
+  {
+    "sequence": "final.160.0",
+    "recordingStartSeconds": 770.96,
+    "recordingEndSeconds": 773.86,
+    "startSeconds": 765.955651,
+    "endSeconds": 768.855651,
+    "start": "12:45",
+    "end": "12:48",
+    "text": "首先开头那个发呆翻车版就是第一位错误，违背具体性原则。"
+  },
+  {
+    "sequence": "final.161.0",
+    "recordingStartSeconds": 773.86,
+    "recordingEndSeconds": 776.64,
+    "startSeconds": 768.855651,
+    "endSeconds": 771.6356509999999,
+    "start": "12:48",
+    "end": "12:51",
+    "text": "大家可以看到，两端提示词只有中断，这一行不同，其他都一模一样。"
+  },
+  {
+    "sequence": "final.162.0",
+    "recordingStartSeconds": 776.64,
+    "recordingEndSeconds": 782.82,
+    "startSeconds": 771.6356509999999,
+    "endSeconds": 777.815651,
+    "start": "12:51",
+    "end": "12:57",
+    "text": "唯一的区别就是右边的这个将抽象的概念转换，为了眼睛就能看到的画面，大幅减少了我们和模型之间的歧义。"
+  },
+  {
+    "sequence": "final.163.0",
+    "recordingStartSeconds": 782.82,
+    "recordingEndSeconds": 786.18,
+    "startSeconds": 777.815651,
+    "endSeconds": 781.1756509999999,
+    "start": "12:57",
+    "end": "13:01",
+    "text": "所以，想要的破碎记忆，闪回的电影特效就能被模型准确还原。"
+  },
+  {
+    "sequence": "final.164.0",
+    "recordingStartSeconds": 786.18,
+    "recordingEndSeconds": 790.4,
+    "startSeconds": 781.1756509999999,
+    "endSeconds": 785.3956509999999,
+    "start": "13:01",
+    "end": "13:05",
+    "text": "一句话总结，具体性原则就是将你心中想要的内容转换为眼睛就能看到的描述。"
+  },
+  {
+    "sequence": "final.165.0",
+    "recordingStartSeconds": 790.4,
+    "recordingEndSeconds": 793.76,
+    "startSeconds": 785.3956509999999,
+    "endSeconds": 788.755651,
+    "start": "13:05",
+    "end": "13:08",
+    "text": "而提示词里面矛盾性导致的问题，往往比违背具体性原则更加离谱。"
+  },
+  {
+    "sequence": "final.166.0",
+    "recordingStartSeconds": 793.76,
+    "recordingEndSeconds": 796.64,
+    "startSeconds": 788.755651,
+    "endSeconds": 791.6356509999999,
+    "start": "13:08",
+    "end": "13:11",
+    "text": "一般表现为模型把你写的东西变成了别的内容。"
+  },
+  {
+    "sequence": "final.167.0",
+    "recordingStartSeconds": 796.64,
+    "recordingEndSeconds": 799.58,
+    "startSeconds": 791.6356509999999,
+    "endSeconds": 794.575651,
+    "start": "13:11",
+    "end": "13:14",
+    "text": "就像左边视频中武士乐器拔刀后刀不见了，变成了一道红色弧线。"
+  },
+  {
+    "sequence": "final.168.0",
+    "recordingStartSeconds": 799.58,
+    "recordingEndSeconds": 802.58,
+    "startSeconds": 794.575651,
+    "endSeconds": 797.575651,
+    "start": "13:14",
+    "end": "13:17",
+    "text": "这个问题其实就出在提示词里的这一句的矛盾性描述。"
+  },
+  {
+    "sequence": "final.169.0",
+    "recordingStartSeconds": 802.58,
+    "recordingEndSeconds": 808.34,
+    "startSeconds": 797.575651,
+    "endSeconds": 803.335651,
+    "start": "13:17",
+    "end": "13:23",
+    "text": "因为衣服炸开必然是碎片状，无法成为弧线，而这里写的成为弧线，就导致模型只能找一个最大概率能做成弧线的目标。"
+  },
+  {
+    "sequence": "final.170.0",
+    "recordingStartSeconds": 808.34,
+    "recordingEndSeconds": 810.9,
+    "startSeconds": 803.335651,
+    "endSeconds": 805.8956509999999,
+    "start": "13:23",
+    "end": "13:25",
+    "text": "最终模型找的是武士手里的刀把，它变成了弧线。"
+  },
+  {
+    "sequence": "final.171.0",
+    "recordingStartSeconds": 810.9,
+    "recordingEndSeconds": 813.72,
+    "startSeconds": 805.8956509999999,
+    "endSeconds": 808.715651,
+    "start": "13:25",
+    "end": "13:28",
+    "text": "解决方法也很简单，我们只要删除这句矛盾性描述即可。"
+  },
+  {
+    "sequence": "final.172.0",
+    "recordingStartSeconds": 813.72,
+    "recordingEndSeconds": 817.66,
+    "startSeconds": 808.715651,
+    "endSeconds": 812.6556509999999,
+    "start": "13:28",
+    "end": "13:32",
+    "text": "一句话总结，非矛盾性原则，就是不要让两个不可能同时成立的存在出现在提示词里。"
+  },
+  {
+    "sequence": "final.173.0",
+    "recordingStartSeconds": 817.66,
+    "recordingEndSeconds": 822.46,
+    "startSeconds": 812.6556509999999,
+    "endSeconds": 817.460315,
+    "start": "13:32",
+    "end": "13:37",
+    "text": "第三类错误是大家最容易忽略和觉得没有问题的点，就是用否定去写提示词，比如不要什么什么。"
+  },
+  {
+    "sequence": "final.174.0",
+    "recordingStartSeconds": 822.46,
+    "recordingEndSeconds": 827.44,
+    "startSeconds": 817.460315,
+    "endSeconds": 822.4367440000001,
+    "start": "13:37",
+    "end": "13:42",
+    "text": "我们以左右这两个视频为例，假设我们原本的计划是像右边视频一样，让小球直接进蓝色框。"
+  },
+  {
+    "sequence": "final.175.0",
+    "recordingStartSeconds": 827.44,
+    "recordingEndSeconds": 833.87,
+    "startSeconds": 822.4367440000001,
+    "endSeconds": 828.86734,
+    "start": "13:42",
+    "end": "13:48",
+    "text": "为了验证理论，左边是用否定提示词，两次抽卡的，结果可以发现左边视频小球要么停在篮框前，要么非去碰一下红色框框。"
+  },
+  {
+    "sequence": "final.176.0",
+    "recordingStartSeconds": 833.87,
+    "recordingEndSeconds": 839.75,
+    "startSeconds": 828.86734,
+    "endSeconds": 834.747376,
+    "start": "13:48",
+    "end": "13:54",
+    "text": "当然这个的解法也非简简，我们只需需将将示示词，不要进直框框部部改成直接进蓝框即可单发出片。"
+  },
+  {
+    "sequence": "final.177.0",
+    "recordingStartSeconds": 839.75,
+    "recordingEndSeconds": 845.33,
+    "startSeconds": 834.747376,
+    "endSeconds": 840.3280960000001,
+    "start": "13:54",
+    "end": "14:00",
+    "text": "总结一下正面描述原则，就是在使用不支持负面描述的视频生成模型时说，你要什么不说不要什么。"
+  },
+  {
+    "sequence": "final.178.0",
+    "recordingStartSeconds": 845.33,
+    "recordingEndSeconds": 847.55,
+    "startSeconds": 840.3280960000001,
+    "endSeconds": 842.5468319999999,
+    "start": "14:00",
+    "end": "14:02",
+    "text": "比如，你想让一辆车不要右转，提示词，就写直接左转。"
+  },
+  {
+    "sequence": "final.179.0",
+    "recordingStartSeconds": 847.55,
+    "recordingEndSeconds": 849.65,
+    "startSeconds": 842.5468319999999,
+    "endSeconds": 844.6456509999999,
+    "start": "14:02",
+    "end": "14:04",
+    "text": "接下来的第四类错误是一个最反直觉的错误。"
+  },
+  {
+    "sequence": "final.180.0",
+    "recordingStartSeconds": 849.65,
+    "recordingEndSeconds": 853.11,
+    "startSeconds": 844.6456509999999,
+    "endSeconds": 848.1068849999999,
+    "start": "14:04",
+    "end": "14:08",
+    "text": "因为有时候我们为了追求效果，可能会不自觉的把提示词细节写的过多。"
+  },
+  {
+    "sequence": "final.181.0",
+    "recordingStartSeconds": 853.11,
+    "recordingEndSeconds": 855.85,
+    "startSeconds": 848.1068849999999,
+    "endSeconds": 850.845107,
+    "start": "14:08",
+    "end": "14:10",
+    "text": "看起来虽然面面俱到到是际这左模型，这提什的做不好了。"
+  },
+  {
+    "sequence": "final.182.0",
+    "recordingStartSeconds": 855.85,
+    "recordingEndSeconds": 859.09,
+    "startSeconds": 850.845107,
+    "endSeconds": 854.0889980000001,
+    "start": "14:10",
+    "end": "14:14",
+    "text": "比如这两段简单的打鸡蛋视频，左边的开裂过程极不自然。"
+  },
+  {
+    "sequence": "final.183.0",
+    "recordingStartSeconds": 859.09,
+    "recordingEndSeconds": 863.73,
+    "startSeconds": 854.0889980000001,
+    "endSeconds": 858.727381,
+    "start": "14:14",
+    "end": "14:18",
+    "text": "但是我们知道很多比cedence二点零模型更差的模型都可以做好蛋壳裂开这种最简单的动作。"
+  },
+  {
+    "sequence": "final.184.0",
+    "recordingStartSeconds": 863.73,
+    "recordingEndSeconds": 865.45,
+    "startSeconds": 858.727381,
+    "endSeconds": 860.4471990000001,
+    "start": "14:18",
+    "end": "14:20",
+    "text": "出现这个问题，原因其实也并不复杂。"
+  },
+  {
+    "sequence": "final.185.0",
+    "recordingStartSeconds": 865.45,
+    "recordingEndSeconds": 869.95,
+    "startSeconds": 860.4471990000001,
+    "endSeconds": 864.946739,
+    "start": "14:20",
+    "end": "14:24",
+    "text": "我们查看左边这个视频生成的提示词，就可以发现这里面指定了十一处具体的细节目标。"
+  },
+  {
+    "sequence": "final.186.0",
+    "recordingStartSeconds": 869.95,
+    "recordingEndSeconds": 871.31,
+    "startSeconds": 864.946739,
+    "endSeconds": 866.3081689999999,
+    "start": "14:24",
+    "end": "14:26",
+    "text": "这就是第一节课拆解加冕。"
+  },
+  {
+    "sequence": "final.187.0",
+    "recordingStartSeconds": 871.31,
+    "recordingEndSeconds": 877.45,
+    "startSeconds": 866.3081689999999,
+    "endSeconds": 872.449373,
+    "start": "14:26",
+    "end": "14:32",
+    "text": "视频中所说要求过多，就像十个甲方，同时按着模型的手去雕刻，每一刀都想往不同的地方走，最终只能雕出一个四不像解法。"
+  },
+  {
+    "sequence": "final.188.0",
+    "recordingStartSeconds": 877.45,
+    "recordingEndSeconds": 886.33,
+    "startSeconds": 872.449373,
+    "endSeconds": 881.327698,
+    "start": "14:32",
+    "end": "14:41",
+    "text": "其实也很简单，我们只需要保留必要的视觉描述，其他全部删掉即可总结一下，避免过度指定原则，就是用细节描述去消除我们和模型之间的歧义，而不是希望用提示词细节去控制每"
+  },
+  {
+    "sequence": "final.189.0",
+    "recordingStartSeconds": 886.33,
+    "recordingEndSeconds": 887.05,
+    "startSeconds": 881.327698,
+    "endSeconds": 882.045746,
+    "start": "14:41",
+    "end": "14:42",
+    "text": "个像素的变化。"
+  },
+  {
+    "sequence": "final.190.0",
+    "recordingStartSeconds": 887.05,
+    "recordingEndSeconds": 892.58,
+    "startSeconds": 882.045746,
+    "endSeconds": 887.5780070000001,
+    "start": "14:42",
+    "end": "14:47",
+    "text": "回顾刚刚的四条战写原则，本质上都是因为当前的AI视频生成模型，并不能真正听懂你的脑中画面。"
+  },
+  {
+    "sequence": "final.191.0",
+    "recordingStartSeconds": 892.58,
+    "recordingEndSeconds": 902.6,
+    "startSeconds": 887.5780070000001,
+    "endSeconds": 897.5971000000001,
+    "start": "14:47",
+    "end": "14:57",
+    "text": "你写下的提示词会先被文本编码器或者类似的语言条件模块翻译成模型能处理的向量就像是一个个地图坐标，只不过我们平时的地图只有XY两个轴，而模型的向量有几百甚至上千个"
+  },
+  {
+    "sequence": "final.192.0",
+    "recordingStartSeconds": 902.6,
+    "recordingEndSeconds": 902.72,
+    "startSeconds": 897.5971000000001,
+    "endSeconds": 897.7171000000001,
+    "start": "14:57",
+    "end": "14:57",
+    "text": "轴。"
+  },
+  {
+    "sequence": "final.193.0",
+    "recordingStartSeconds": 902.72,
+    "recordingEndSeconds": 909.52,
+    "startSeconds": 897.7171000000001,
+    "endSeconds": 904.518135,
+    "start": "14:57",
+    "end": "15:04",
+    "text": "随后，这些向量会通过交叉注意力或者类似的条件注入机制，结合模型在训练中学到的条件去噪范围，影响视频的去噪方向。"
+  },
+  {
+    "sequence": "final.194.0",
+    "recordingStartSeconds": 909.54,
+    "recordingEndSeconds": 913.66,
+    "startSeconds": 904.538135,
+    "endSeconds": 908.654651,
+    "start": "15:04",
+    "end": "15:08",
+    "text": "比如，简单理解为模型在不断的猜测，一团雪花噪声该被还原成什么画面？"
+  },
+  {
+    "sequence": "final.195.0",
+    "recordingStartSeconds": 913.66,
+    "recordingEndSeconds": 922.42,
+    "startSeconds": 908.654651,
+    "endSeconds": 917.415767,
+    "start": "15:08",
+    "end": "15:17",
+    "text": "所以，控制当前AI视频生成模型的最好方法，就是收窄它的条件、采样范围，也就是猜测范围，把它从一大片可能结果里拉到一个更小、更干净、更集中的生成范围里。"
+  },
+  {
+    "sequence": "final.196.0",
+    "recordingStartSeconds": 922.42,
+    "recordingEndSeconds": 930.56,
+    "startSeconds": 917.415767,
+    "endSeconds": 925.5578419999999,
+    "start": "15:17",
+    "end": "15:25",
+    "text": "就像本来我们需要去大海捞针，而你直接用这四个原则，对这根针进行了卫星定位，帮你画出一片更小的打捞区，范围越小，无效，捕捞就会越少，抽卡浪费自然也会越少。"
+  },
+  {
+    "sequence": "final.197.0",
+    "recordingStartSeconds": 930.56,
+    "recordingEndSeconds": 933.08,
+    "startSeconds": 925.5578419999999,
+    "endSeconds": 928.076989,
+    "start": "15:25",
+    "end": "15:28",
+    "text": "但是大家创作时，肯定还会遇到一个特殊情况。"
+  },
+  {
+    "sequence": "final.198.0",
+    "recordingStartSeconds": 933.08,
+    "recordingEndSeconds": 939,
+    "startSeconds": 928.076989,
+    "endSeconds": 933.9957370000001,
+    "start": "15:28",
+    "end": "15:33",
+    "text": "在这个情况下，我们并没有违背任何原则，要素也运用得当，但写好提示词，经过多轮生成和修改，就是无法得到想要的结果。"
+  },
+  {
+    "sequence": "final.199.0",
+    "recordingStartSeconds": 939,
+    "recordingEndSeconds": 941.76,
+    "startSeconds": 933.9957370000001,
+    "endSeconds": 936.7560139999999,
+    "start": "15:33",
+    "end": "15:36",
+    "text": "这时，只要运用逐项实现思维，其实就可以完美解决。"
+  },
+  {
+    "sequence": "final.200.0",
+    "recordingStartSeconds": 941.76,
+    "recordingEndSeconds": 944.44,
+    "startSeconds": 936.7560139999999,
+    "endSeconds": 939.435864,
+    "start": "15:36",
+    "end": "15:39",
+    "text": "以这个案例为例，我们来说明什么是逐项实现思维。"
+  },
+  {
+    "sequence": "final.201.0",
+    "recordingStartSeconds": 944.44,
+    "recordingEndSeconds": 948.58,
+    "startSeconds": 939.435864,
+    "endSeconds": 943.57563,
+    "start": "15:39",
+    "end": "15:43",
+    "text": "假设甲方需要沉入水底的战士，被战甲状光线附着全身后，在实体化变成坚硬的战甲。"
+  },
+  {
+    "sequence": "final.202.0",
+    "recordingStartSeconds": 948.58,
+    "recordingEndSeconds": 952.45,
+    "startSeconds": 943.57563,
+    "endSeconds": 947.448257,
+    "start": "15:43",
+    "end": "15:47",
+    "text": "假于某些难以一次性实现的特殊需求，我们选择逐步实现，往往效果更好。"
+  },
+  {
+    "sequence": "final.203.0",
+    "recordingStartSeconds": 952.45,
+    "recordingEndSeconds": 955.81,
+    "startSeconds": 947.448257,
+    "endSeconds": 950.8047439999999,
+    "start": "15:47",
+    "end": "15:50",
+    "text": "比如，第一步，先确定出沉入海给体的示示示提示词，不做任何战假附着。"
+  },
+  {
+    "sequence": "final.204.0",
+    "recordingStartSeconds": 955.81,
+    "recordingEndSeconds": 963.31,
+    "startSeconds": 950.8047439999999,
+    "endSeconds": 958.3077709999999,
+    "start": "15:50",
+    "end": "15:58",
+    "text": "第二步，在第一步提示词的基础，上上做战假附着，不做光线实体化，将最复杂的任务放在最后，确保哪怕失败了，也可以回退使用这一步的结果。"
+  },
+  {
+    "sequence": "final.205.0",
+    "recordingStartSeconds": 963.31,
+    "recordingEndSeconds": 968.67,
+    "startSeconds": 958.3077709999999,
+    "endSeconds": 963.665918,
+    "start": "15:58",
+    "end": "16:03",
+    "text": "第三步，我们在前两步确定下来的提示词之上，再加入光线实体化的内容，得到最终成品，所以逐项实现思维。"
+  },
+  {
+    "sequence": "final.206.0",
+    "recordingStartSeconds": 968.67,
+    "recordingEndSeconds": 975.41,
+    "startSeconds": 963.665918,
+    "endSeconds": 970.4058319999999,
+    "start": "16:03",
+    "end": "16:10",
+    "text": "简单说就是先写一个简单的提示词，然后逐步增加内容到一轮只新增和实现一个画面要求，一点点的完成极具想象和创造力的画面。"
+  },
+  {
+    "sequence": "final.207.0",
+    "recordingStartSeconds": 975.41,
+    "recordingEndSeconds": 976.895,
+    "startSeconds": 970.4058319999999,
+    "endSeconds": 971.890754,
+    "start": "16:10",
+    "end": "16:11",
+    "text": "到这里整套课程就全部结束啦。"
+  },
+  {
+    "sequence": "final.208.0",
+    "recordingStartSeconds": 976.895,
+    "recordingEndSeconds": 976.995,
+    "startSeconds": 971.890754,
+    "endSeconds": 971.990754,
+    "start": "16:11",
+    "end": "16:11",
+    "text": "如果有不懂的地方可以多看几次，相信大家一定可以创作出属于自己的精彩视频。"
+  }
+]
