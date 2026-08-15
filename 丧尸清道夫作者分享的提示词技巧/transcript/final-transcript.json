@@ -1,0 +1,652 @@
+[
+  {
+    "sequence": "final.0.0",
+    "recordingStartSeconds": 1.68,
+    "recordingEndSeconds": 8.62,
+    "startSeconds": 41.400136,
+    "endSeconds": 48.340136,
+    "start": "0:41",
+    "end": "0:48",
+    "text": "通常我的视频提示词都会由三个大部分组成，呃，基础设定、氛围、画质，还有画面内容。"
+  },
+  {
+    "sequence": "final.1.0",
+    "recordingStartSeconds": 9.18,
+    "recordingEndSeconds": 13.36,
+    "startSeconds": 48.900136,
+    "endSeconds": 53.08013600000001,
+    "start": "0:48",
+    "end": "0:53",
+    "text": "首先基础设定指的就是时间、地点、人物这些关键元素。"
+  },
+  {
+    "sequence": "final.2.0",
+    "recordingStartSeconds": 13.68,
+    "recordingEndSeconds": 19.46,
+    "startSeconds": 53.400136,
+    "endSeconds": 59.180136000000005,
+    "start": "0:53",
+    "end": "0:59",
+    "text": "很多人会觉得只要把图片做好，然后直接丢给AI,然后把文案给它就可以了。"
+  },
+  {
+    "sequence": "final.3.0",
+    "recordingStartSeconds": 19.46,
+    "recordingEndSeconds": 21.74,
+    "startSeconds": 59.180136000000005,
+    "endSeconds": 61.460136000000006,
+    "start": "0:59",
+    "end": "1:01",
+    "text": "但是这里是一个很大的误区。"
+  },
+  {
+    "sequence": "final.4.0",
+    "recordingStartSeconds": 21.74,
+    "recordingEndSeconds": 35.32,
+    "startSeconds": 61.460136000000006,
+    "endSeconds": 75.04013599999999,
+    "start": "1:01",
+    "end": "1:15",
+    "text": "而我通常的习惯会把参考图给到小云雀以后，对其进行一个简单的描述，呃，以确保AI模型能够知道我给它的是什么东西，同时也能够锁定住我提供的参考图。"
+  },
+  {
+    "sequence": "final.5.0",
+    "recordingStartSeconds": 35.32,
+    "recordingEndSeconds": 39.94,
+    "startSeconds": 75.04013599999999,
+    "endSeconds": 79.660136,
+    "start": "1:15",
+    "end": "1:19",
+    "text": "与最后视频出来了以后，呈现的这些的各个方面的一致性。"
+  },
+  {
+    "sequence": "final.6.0",
+    "recordingStartSeconds": 39.94,
+    "recordingEndSeconds": 44.1,
+    "startSeconds": 79.660136,
+    "endSeconds": 83.82013599999999,
+    "start": "1:19",
+    "end": "1:23",
+    "text": "在最后这里往往是大家最容易忽略的一点就是声音。"
+  },
+  {
+    "sequence": "final.7.0",
+    "recordingStartSeconds": 44.1,
+    "recordingEndSeconds": 46.52,
+    "startSeconds": 83.82013599999999,
+    "endSeconds": 86.240136,
+    "start": "1:23",
+    "end": "1:26",
+    "text": "呃，CS二点零零是画同步生成。"
+  },
+  {
+    "sequence": "final.8.0",
+    "recordingStartSeconds": 46.52,
+    "recordingEndSeconds": 53.56,
+    "startSeconds": 86.240136,
+    "endSeconds": 93.280136,
+    "start": "1:26",
+    "end": "1:33",
+    "text": "我在之前使用沉浸式短片的时候，它它经常会自动为我生成一些后期制作才要用到的氛围。"
+  },
+  {
+    "sequence": "final.9.0",
+    "recordingStartSeconds": 53.72,
+    "recordingEndSeconds": 59.28,
+    "startSeconds": 93.440136,
+    "endSeconds": 99.000136,
+    "start": "1:33",
+    "end": "1:39",
+    "text": "音还有背景音乐这些，而我是需要后期剪辑和二次配乐的。"
+  },
+  {
+    "sequence": "final.10.0",
+    "recordingStartSeconds": 59.28,
+    "recordingEndSeconds": 65.37,
+    "startSeconds": 99.000136,
+    "endSeconds": 105.090136,
+    "start": "1:39",
+    "end": "1:45",
+    "text": "呃，为了保证这个剪辑的时候的过渡的自然，我就会对音声音加入一些限制。"
+  },
+  {
+    "sequence": "final.11.0",
+    "recordingStartSeconds": 65.37,
+    "recordingEndSeconds": 70.57,
+    "startSeconds": 105.090136,
+    "endSeconds": 110.29013599999999,
+    "start": "1:45",
+    "end": "1:50",
+    "text": "第二个氛围与画质，这个其实是画面最终呈现质感的关键。"
+  },
+  {
+    "sequence": "final.12.0",
+    "recordingStartSeconds": 70.57,
+    "recordingEndSeconds": 76.83,
+    "startSeconds": 110.29013599999999,
+    "endSeconds": 116.550136,
+    "start": "1:50",
+    "end": "1:56",
+    "text": "呃，风格核心就是你画面所需要突出的重点啊，同时我也会加入一些限制词。"
+  },
+  {
+    "sequence": "final.13.0",
+    "recordingStartSeconds": 76.83,
+    "recordingEndSeconds": 80.45,
+    "startSeconds": 116.550136,
+    "endSeconds": 120.170136,
+    "start": "1:56",
+    "end": "2:00",
+    "text": "比如我要突出的重点，就是原子朋克的风格。"
+  },
+  {
+    "sequence": "final.14.0",
+    "recordingStartSeconds": 80.45,
+    "recordingEndSeconds": 85.37,
+    "startSeconds": 120.170136,
+    "endSeconds": 125.090136,
+    "start": "2:00",
+    "end": "2:05",
+    "text": "呃，末日丧尸，然后需要是电影集的质感，这个是我需要突出的重点。"
+  },
+  {
+    "sequence": "final.15.0",
+    "recordingStartSeconds": 85.37,
+    "recordingEndSeconds": 93.63,
+    "startSeconds": 125.090136,
+    "endSeconds": 133.350136,
+    "start": "2:05",
+    "end": "2:13",
+    "text": "同时会加入一些限制词，呃，后面这里的杜绝游戏c机感，杜绝动作僵硬啊这一类的限制。"
+  },
+  {
+    "sequence": "final.16.0",
+    "recordingStartSeconds": 93.63,
+    "recordingEndSeconds": 104.81,
+    "startSeconds": 133.350136,
+    "endSeconds": 144.530136,
+    "start": "2:13",
+    "end": "2:24",
+    "text": "然后呃其实这里有一个小技巧，就是很多人制作的视频，它的AI味道会很明显啊，可以尝试像我一样加入这几个关键词，就是抄写时极致逼真。"
+  },
+  {
+    "sequence": "final.17.0",
+    "recordingStartSeconds": 104.81,
+    "recordingEndSeconds": 111.07,
+    "startSeconds": 144.530136,
+    "endSeconds": 150.790136,
+    "start": "2:24",
+    "end": "2:30",
+    "text": "然后嗯这个这个这个真人实景拍摄啊，然后我相信你用了这几个提示。"
+  },
+  {
+    "sequence": "final.18.0",
+    "recordingStartSeconds": 111.07,
+    "recordingEndSeconds": 116.33,
+    "startSeconds": 150.790136,
+    "endSeconds": 156.050136,
+    "start": "2:30",
+    "end": "2:36",
+    "text": "呃，这几个关键词加进去以后，你生成的画面的质感会比以往有明显的优化。"
+  },
+  {
+    "sequence": "final.19.0",
+    "recordingStartSeconds": 116.33,
+    "recordingEndSeconds": 123.08,
+    "startSeconds": 156.050136,
+    "endSeconds": 162.800136,
+    "start": "2:36",
+    "end": "2:42",
+    "text": "然后同时我也会在最后这里相当于形容一下嗯大体的氛围。"
+  },
+  {
+    "sequence": "final.20.0",
+    "recordingStartSeconds": 123.18,
+    "recordingEndSeconds": 130.38,
+    "startSeconds": 162.900136,
+    "endSeconds": 170.100136,
+    "start": "2:42",
+    "end": "2:50",
+    "text": "就比如本来闲适的场景与恐怖的丧尸形成强烈的对比，强烈的荒诞反差。"
+  },
+  {
+    "sequence": "final.21.0",
+    "recordingStartSeconds": 130.38,
+    "recordingEndSeconds": 135.28,
+    "startSeconds": 170.100136,
+    "endSeconds": 175.000136,
+    "start": "2:50",
+    "end": "2:55",
+    "text": "呃，保持就是奔跑的速度感，然后整体氛围幽默且滑稽。"
+  },
+  {
+    "sequence": "final.22.0",
+    "recordingStartSeconds": 135.28,
+    "recordingEndSeconds": 139.98,
+    "startSeconds": 175.000136,
+    "endSeconds": 179.700136,
+    "start": "2:55",
+    "end": "2:59",
+    "text": "就是我也会大概的描述一下我需要的这个氛围是什么样的。"
+  },
+  {
+    "sequence": "final.23.0",
+    "recordingStartSeconds": 139.98,
+    "recordingEndSeconds": 146.36,
+    "startSeconds": 179.700136,
+    "endSeconds": 186.080136,
+    "start": "2:59",
+    "end": "3:06",
+    "text": "然后视觉基调呃是用来让AI模拟一些拍摄的设备，以达到真实拍摄的效果。"
+  },
+  {
+    "sequence": "final.24.0",
+    "recordingStartSeconds": 146.36,
+    "recordingEndSeconds": 156.23,
+    "startSeconds": 186.080136,
+    "endSeconds": 195.950136,
+    "start": "3:06",
+    "end": "3:15",
+    "text": "大家可以选择一些自己喜欢的设备，也可以去了解一下不同的设备会有不同的一些呈现的效果，也不用和我一模一样。"
+  },
+  {
+    "sequence": "final.25.0",
+    "recordingStartSeconds": 156.23,
+    "recordingEndSeconds": 160.85,
+    "startSeconds": 195.950136,
+    "endSeconds": 200.570136,
+    "start": "3:15",
+    "end": "3:20",
+    "text": "呃，最后这个色彩的影调，色彩与影调就比较好理解。"
+  },
+  {
+    "sequence": "final.26.0",
+    "recordingStartSeconds": 160.85,
+    "recordingEndSeconds": 167.31,
+    "startSeconds": 200.570136,
+    "endSeconds": 207.030136,
+    "start": "3:20",
+    "end": "3:27",
+    "text": "大家可以学习一下后期的调色相关的专业知识，或者是多看看电影啊，多分析一下。"
+  },
+  {
+    "sequence": "final.27.0",
+    "recordingStartSeconds": 167.31,
+    "recordingEndSeconds": 173.82,
+    "startSeconds": 207.030136,
+    "endSeconds": 213.540136,
+    "start": "3:27",
+    "end": "3:33",
+    "text": "然后稍加练习，其实基本的色调或者影调都可以掌握掌握一部分了。"
+  },
+  {
+    "sequence": "final.28.0",
+    "recordingStartSeconds": 173.82,
+    "recordingEndSeconds": 181.38,
+    "startSeconds": 213.540136,
+    "endSeconds": 221.100136,
+    "start": "3:33",
+    "end": "3:41",
+    "text": "第三个部分就是画面内容啊，顾名思义就是你的视频想要表达什么也是关键的重点。"
+  },
+  {
+    "sequence": "final.29.0",
+    "recordingStartSeconds": 181.38,
+    "recordingEndSeconds": 184.2,
+    "startSeconds": 221.100136,
+    "endSeconds": 223.92013599999999,
+    "start": "3:41",
+    "end": "3:43",
+    "text": "我会把它拆分为五个小项。"
+  },
+  {
+    "sequence": "final.30.0",
+    "recordingStartSeconds": 184.2,
+    "recordingEndSeconds": 192.28,
+    "startSeconds": 223.92013599999999,
+    "endSeconds": 232.000136,
+    "start": "3:43",
+    "end": "3:52",
+    "text": "呃，来告诉大家，呃，第一个就是分镜，这一次生成的视频里，你是需要多分镜还是单镜头一镜到底。"
+  },
+  {
+    "sequence": "final.31.0",
+    "recordingStartSeconds": 192.3,
+    "recordingEndSeconds": 199.18,
+    "startSeconds": 232.020136,
+    "endSeconds": 238.902742,
+    "start": "3:52",
+    "end": "3:58",
+    "text": "同时我也会就是简单的写一下这个时间，就是把控住分镜，每个分镜呈现的时间是有多长。"
+  },
+  {
+    "sequence": "final.32.0",
+    "recordingStartSeconds": 199.18,
+    "recordingEndSeconds": 215.64,
+    "startSeconds": 238.902742,
+    "endSeconds": 255.361098,
+    "start": "3:58",
+    "end": "4:15",
+    "text": "这里我用我的经验告诉告诉大家，他其实不会精准的锁定每个分镜的时长啊，但是可以大概率的定住在这一次就是你抽的这张卡里，它这个分镜所占的比重会有多少。"
+  },
+  {
+    "sequence": "final.33.0",
+    "recordingStartSeconds": 215.64,
+    "recordingEndSeconds": 233.9,
+    "startSeconds": 255.361098,
+    "endSeconds": 273.620338,
+    "start": "4:15",
+    "end": "4:33",
+    "text": "然后第二个就是景别啊，像一般的特写啊、近景啊、中景啊、远景啊，还有一些嗯微距镜头，或者是史诗级大广角镜头，或者是一些什么呃比较特殊的类似监控这样的镜头。"
+  },
+  {
+    "sequence": "final.34.0",
+    "recordingStartSeconds": 233.9,
+    "recordingEndSeconds": 249.55,
+    "startSeconds": 273.620338,
+    "endSeconds": 289.269542,
+    "start": "4:33",
+    "end": "4:49",
+    "text": "然后啊大家其实都是可以去了解一下，包括我我要讲的第三点构图、什么三分线构图、黄金分割线构图、呃，对角线构图、引导线、构图哦，还有一些荷呃特殊的荷兰角构图等等等等"
+  },
+  {
+    "sequence": "final.35.0",
+    "recordingStartSeconds": 249.55,
+    "recordingEndSeconds": 252.71,
+    "startSeconds": 289.269542,
+    "endSeconds": 292.44072900000003,
+    "start": "4:49",
+    "end": "4:52",
+    "text": "，以及画面中的主体，它在什么位置，前景是什么？"
+  },
+  {
+    "sequence": "final.36.0",
+    "recordingStartSeconds": 253.01,
+    "recordingEndSeconds": 254.65,
+    "startSeconds": 292.740729,
+    "endSeconds": 294.372352,
+    "start": "4:52",
+    "end": "4:54",
+    "text": "背景是什么？"
+  },
+  {
+    "sequence": "final.37.0",
+    "recordingStartSeconds": 254.65,
+    "recordingEndSeconds": 260.07,
+    "startSeconds": 294.372352,
+    "endSeconds": 299.791341,
+    "start": "4:54",
+    "end": "4:59",
+    "text": "呃，这些其实都是摄影或者是影视相关的知识，有兴趣的朋友可以自己去了解一下。"
+  },
+  {
+    "sequence": "final.38.0",
+    "recordingStartSeconds": 260.07,
+    "recordingEndSeconds": 263.935,
+    "startSeconds": 299.791341,
+    "endSeconds": 303.66276899999997,
+    "start": "4:59",
+    "end": "5:03",
+    "text": "由于时长的原因，我就不一一赘述了。"
+  },
+  {
+    "sequence": "final.39.0",
+    "recordingStartSeconds": 264.55,
+    "recordingEndSeconds": 272.57,
+    "startSeconds": 304.272242,
+    "endSeconds": 312.291775,
+    "start": "5:04",
+    "end": "5:12",
+    "text": "第四个就是运镜的手法也是一样的，像基本的推拉摇移，或者是固定镜头有一些特殊的吧。"
+  },
+  {
+    "sequence": "final.40.0",
+    "recordingStartSeconds": 272.57,
+    "recordingEndSeconds": 285.25,
+    "startSeconds": 312.291775,
+    "endSeconds": 324.973159,
+    "start": "5:12",
+    "end": "5:24",
+    "text": "呃，像比如说手持拆手持拍摄或者是第一人称，模拟第一人称呃，或者是呃一些哦比较特殊的稀区苛刻变焦这样的特别一点的镜头。"
+  },
+  {
+    "sequence": "final.41.0",
+    "recordingStartSeconds": 285.25,
+    "recordingEndSeconds": 293.25,
+    "startSeconds": 324.973159,
+    "endSeconds": 332.97211,
+    "start": "5:24",
+    "end": "5:32",
+    "text": "大家其实有机会都可以去学习一下，会对你呃在未来编写提示词会有很大的帮助。"
+  },
+  {
+    "sequence": "final.42.0",
+    "recordingStartSeconds": 293.25,
+    "recordingEndSeconds": 300.58,
+    "startSeconds": 332.97211,
+    "endSeconds": 340.30463399999996,
+    "start": "5:32",
+    "end": "5:40",
+    "text": "最后一个内容也就是你的故事要要求画面呈现出的内容或者是信息是什么？"
+  },
+  {
+    "sequence": "final.43.0",
+    "recordingStartSeconds": 300.62,
+    "recordingEndSeconds": 305.28,
+    "startSeconds": 340.344634,
+    "endSeconds": 345.004729,
+    "start": "5:40",
+    "end": "5:45",
+    "text": "这个其实呃想到什么就写什么，就跟说白话和别人聊天一样。"
+  },
+  {
+    "sequence": "final.44.0",
+    "recordingStartSeconds": 305.28,
+    "recordingEndSeconds": 314.6,
+    "startSeconds": 345.004729,
+    "endSeconds": 354.319763,
+    "start": "5:45",
+    "end": "5:54",
+    "text": "这唯一的技巧也是我认为的重点，就是大家可以考虑加入一些氛围的提示词，去就是描述你需要什么样的氛围。"
+  },
+  {
+    "sequence": "final.45.0",
+    "recordingStartSeconds": 314.6,
+    "recordingEndSeconds": 325.45,
+    "startSeconds": 354.319763,
+    "endSeconds": 365.179827,
+    "start": "5:54",
+    "end": "6:05",
+    "text": "就是大概我会，比如这里整体氛围幽默诙谐，就是我想要得到一个幽默诙谐的这样的感觉的这样的画面。"
+  },
+  {
+    "sequence": "final.46.0",
+    "recordingStartSeconds": 325.45,
+    "recordingEndSeconds": 329.41,
+    "startSeconds": 365.179827,
+    "endSeconds": 369.13229,
+    "start": "6:05",
+    "end": "6:09",
+    "text": "然后就是你可这样就可以让AI知道你要的是一个什么感觉。"
+  },
+  {
+    "sequence": "final.47.0",
+    "recordingStartSeconds": 329.41,
+    "recordingEndSeconds": 333.69,
+    "startSeconds": 369.13229,
+    "endSeconds": 373.420076,
+    "start": "6:09",
+    "end": "6:13",
+    "text": "包括就是在某些时候，画面里出现崩坏或者是不符合逻辑的情况。"
+  },
+  {
+    "sequence": "final.48.0",
+    "recordingStartSeconds": 333.69,
+    "recordingEndSeconds": 351.81,
+    "startSeconds": 373.420076,
+    "endSeconds": 390.30985000000004,
+    "start": "6:13",
+    "end": "6:30",
+    "text": "其实也可以考虑换一种表达方式，呃，就是不要用太过于指令或者是命令的课文去指挥AI.就是呃你要让AI知道你要干什么，就是在提示词里可以告诉AI.比如说嗯要怎么做，"
+  },
+  {
+    "sequence": "final.49.0",
+    "recordingStartSeconds": 351.81,
+    "recordingEndSeconds": 352.85,
+    "startSeconds": 390.30985000000004,
+    "endSeconds": 391.34414000000004,
+    "start": "6:30",
+    "end": "6:31",
+    "text": "为什么要这样做。"
+  },
+  {
+    "sequence": "final.50.0",
+    "recordingStartSeconds": 352.85,
+    "recordingEndSeconds": 355.37,
+    "startSeconds": 391.34414000000004,
+    "endSeconds": 393.86312100000004,
+    "start": "6:31",
+    "end": "6:33",
+    "text": "呃，这样做需要表达的效果是什么？"
+  },
+  {
+    "sequence": "final.51.0",
+    "recordingStartSeconds": 355.37,
+    "recordingEndSeconds": 361.14,
+    "startSeconds": 393.86312100000004,
+    "endSeconds": 399.63277999999997,
+    "start": "6:33",
+    "end": "6:39",
+    "text": "就还是拿刚才这样的举例要怎么做。"
+  },
+  {
+    "sequence": "final.52.0",
+    "recordingStartSeconds": 361.14,
+    "recordingEndSeconds": 371.2,
+    "startSeconds": 399.63277999999997,
+    "endSeconds": 409.691601,
+    "start": "6:39",
+    "end": "6:49",
+    "text": "鸵鸟脚掌猛踩报纸，然后被粘到脚上带走，然后另一只脚抬起，试图甩开粘在脚上的报纸，就是要怎么做，我要这样去做。"
+  },
+  {
+    "sequence": "final.53.0",
+    "recordingStartSeconds": 371.2,
+    "recordingEndSeconds": 373.48,
+    "startSeconds": 409.691601,
+    "endSeconds": 411.97476800000004,
+    "start": "6:49",
+    "end": "6:51",
+    "text": "然后为什么要这么做呢？"
+  },
+  {
+    "sequence": "final.54.0",
+    "recordingStartSeconds": 373.48,
+    "recordingEndSeconds": 379.64,
+    "startSeconds": 411.97476800000004,
+    "endSeconds": 418.13109899999995,
+    "start": "6:51",
+    "end": "6:58",
+    "text": "是因为鸵鸟脚上粘住了报纸，使其很不舒服，就是它是有原因的。"
+  },
+  {
+    "sequence": "final.55.0",
+    "recordingStartSeconds": 379.64,
+    "recordingEndSeconds": 389.06,
+    "startSeconds": 418.13109899999995,
+    "endSeconds": 427.556882,
+    "start": "6:58",
+    "end": "7:07",
+    "text": "它因为后面变成了改变了奔跑模式，变为单脚跳跃前进，然后试图甩开脚上的报纸，就是会有一个原因，AI才能理解。"
+  },
+  {
+    "sequence": "final.56.0",
+    "recordingStartSeconds": 389.06,
+    "recordingEndSeconds": 391.9,
+    "startSeconds": 427.556882,
+    "endSeconds": 430.396214,
+    "start": "7:07",
+    "end": "7:10",
+    "text": "你想你你要为什么要这么做，会得到一个什么效果。"
+  },
+  {
+    "sequence": "final.57.0",
+    "recordingStartSeconds": 391.9,
+    "recordingEndSeconds": 398.4,
+    "startSeconds": 430.396214,
+    "endSeconds": 436.900488,
+    "start": "7:10",
+    "end": "7:16",
+    "text": "就是我刚才说的，我想要整体的氛围，诙谐幽默，才有了刚才去描述的这些画面啊。"
+  },
+  {
+    "sequence": "final.58.0",
+    "recordingStartSeconds": 398.42,
+    "recordingEndSeconds": 411.82,
+    "startSeconds": 436.92048800000003,
+    "endSeconds": 450.319163,
+    "start": "7:16",
+    "end": "7:30",
+    "text": "总结来说就是不要把AI当做冰冷的工具，呃，要把它想象成你的创作伙伴，呃，不要去命令它，而是指引它来完成，或者是配合你完成每一个复杂的工作。"
+  },
+  {
+    "sequence": "final.59.0",
+    "recordingStartSeconds": 411.82,
+    "recordingEndSeconds": 417.78,
+    "startSeconds": 450.319163,
+    "endSeconds": 456.27441699999997,
+    "start": "7:30",
+    "end": "7:36",
+    "text": "同时要说一下我个人的习惯是很少使用分镜图、呃，首尾针，还有故事版。"
+  },
+  {
+    "sequence": "final.60.0",
+    "recordingStartSeconds": 418.1,
+    "recordingEndSeconds": 429.69,
+    "startSeconds": 456.594417,
+    "endSeconds": 468.190841,
+    "start": "7:36",
+    "end": "7:48",
+    "text": "呃，不是说这些方法不好，而是说我的脑海中本来就有了我想要的画面，呃，同时我也想极大的去发挥c dance二点零的这个潜能。"
+  },
+  {
+    "sequence": "final.61.0",
+    "recordingStartSeconds": 429.69,
+    "recordingEndSeconds": 437.61,
+    "startSeconds": 468.190841,
+    "endSeconds": 476.109836,
+    "start": "7:48",
+    "end": "7:56",
+    "text": "呃，虽然说我的这个方法会频繁的抽卡啊，但是在某些时候会收获到意想不到的惊喜。"
+  },
+  {
+    "sequence": "final.62.0",
+    "recordingStartSeconds": 437.61,
+    "recordingEndSeconds": 447.79,
+    "startSeconds": 476.109836,
+    "endSeconds": 486.281023,
+    "start": "7:56",
+    "end": "8:06",
+    "text": "呃，也希望我的摄影同行们分享一些关于构图啊、运镜啊、色彩、色彩、影调啊这些的相关专业知识，让大家学习一下。"
+  },
+  {
+    "sequence": "final.63.0",
+    "recordingStartSeconds": 447.79,
+    "recordingEndSeconds": 454.19,
+    "startSeconds": 486.281023,
+    "endSeconds": 492.683454,
+    "start": "8:06",
+    "end": "8:12",
+    "text": "呃，想要学习AI的朋友呢，或者是已经入行的，呃，可以不必像我一样单纯的靠文案控制。"
+  },
+  {
+    "sequence": "final.64.0",
+    "recordingStartSeconds": 454.19,
+    "recordingEndSeconds": 456.255,
+    "startSeconds": 492.683454,
+    "endSeconds": 494.750248,
+    "start": "8:12",
+    "end": "8:14",
+    "text": "但是刚才说的这些知识，我觉得还是可以适当的去了解一下。"
+  }
+]
